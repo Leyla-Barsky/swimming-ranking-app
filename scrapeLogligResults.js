@@ -1,4 +1,3 @@
-
 const { chromium } = require('playwright');
 const { PDFParse } = require('pdf-parse');
 const fs = require('fs');
@@ -20,11 +19,25 @@ const METADATA_PATH = './client/public/loglig_competition_metadata.json';
 function convertDate(dateText) {
     if (!dateText) return null;
 
-    const match = dateText.match(/(\d{2})\/(\d{2})\/(\d{4})/);
+    // פורמט ישראלי: DD/MM/YYYY
+    const israelDate = dateText.match(
+        /(\d{2})\/(\d{2})\/(\d{4})/
+    );
 
-    if (!match) return null;
+    if (israelDate) {
+        return `${israelDate[3]}-${israelDate[2]}-${israelDate[1]}`;
+    }
 
-    return `${match[3]}-${match[2]}-${match[1]}`;
+    // פורמט ISO: YYYY-MM-DD
+    const isoDate = dateText.match(
+        /(\d{4})-(\d{2})-(\d{2})/
+    );
+
+    if (isoDate) {
+        return isoDate[0];
+    }
+
+    return null;
 }
 
 function extractDateText(text) {
@@ -74,19 +87,19 @@ function detectPoolLength(text) {
         .replace(/\s+/g, '')
         .replace(/[\u200e\u200f\u202a-\u202e]/g, '');
 
-    const is25Meters = /25(?:מטר|מ['׳״"]?)/.test(cleanText);
-    const is50Meters = /50(?:מטר|מ['׳״"]?)/.test(cleanText);
+    const is25Meters =
+        /בריכה(?:באורך|של)?25מטר/.test(cleanText) ||
+        /בריכ[הת]?קצרה/.test(cleanText);
 
-    const isShortPool = /בריכ[הת]?קצרה/.test(cleanText);
-    const isLongPool = /בריכ[הת]?ארוכה/.test(cleanText);
+    const is50Meters =
+        /בריכה(?:באורך|של)?50מטר/.test(cleanText) ||
+        /בריכ[הת]?ארוכה/.test(cleanText);
 
-    const has25 = is25Meters || isShortPool;
-    const has50 = is50Meters || isLongPool;
+    // במקרה של מידע סותר לא מנחשים
+    if (is25Meters && is50Meters) return null;
 
-    if (has25 && has50) return null;
-
-    if (has25) return '25';
-    if (has50) return '50';
+    if (is25Meters) return '25';
+    if (is50Meters) return '50';
 
     return null;
 }
@@ -97,34 +110,37 @@ function getPoolLengthFromRules({
     competitionPageText,
     dateText
 }) {
-    const regulationPoolLength = detectPoolLength(regulationText);
-
-    if (regulationPoolLength) {
-        return {
-            poolLength: regulationPoolLength,
-            reason: 'זוהה בתקנון'
-        };
-    }
-
+    // קודם בודקים מידע מפורש בתקנון ובשם התחרות
     const allCompetitionText = [
         competitionTitle || '',
         competitionPageText || '',
         regulationText || ''
     ].join(' ');
 
-    const isWingate = allCompetitionText.includes('וינגייט');
-    const month = getMonthFromDate(dateText);
+    const explicitPoolLength = detectPoolLength(allCompetitionText);
 
-    if (isWingate && month !== null && month >= 3 && month <= 8) {
+    if (explicitPoolLength) {
         return {
-            poolLength: '50',
-            reason: 'וינגייט, מרץ עד אוגוסט'
+            poolLength: explicitPoolLength,
+            reason: 'זוהה במפורש בשם התחרות או בתקנון'
         };
     }
 
+    // חריג: מכון וינגייט בחודשים אפריל עד יולי
+    const isWingate = allCompetitionText.includes('וינגייט');
+    const month = getMonthFromDate(dateText);
+
+    if (isWingate && month !== null && month >= 4 && month <= 7) {
+        return {
+            poolLength: '50',
+            reason: 'מכון וינגייט, אפריל עד יולי'
+        };
+    }
+
+    // ברירת מחדל
     return {
         poolLength: '25',
-        reason: 'ברירת מחדל לפי כללי הבריכות'
+        reason: 'ברירת מחדל'
     };
 }
 
@@ -254,6 +270,11 @@ function loadExistingResults() {
         );
     }
 }
+
+// --------------------------------------------------
+// שמירה בטוחה של JSON
+// --------------------------------------------------
+
 function safeWriteJson(filePath, data) {
     const tempPath = `${filePath}.tmp`;
 
@@ -284,6 +305,7 @@ function safeWriteJson(filePath, data) {
         throw error;
     }
 }
+
 // --------------------------------------------------
 // הסורק הראשי
 // --------------------------------------------------
@@ -303,39 +325,44 @@ async function scrapeLogligResults() {
 
         const existingResults = loadExistingResults();
 
-const resultsMap = new Map();
+        const resultsMap = new Map();
 
-existingResults.forEach((result, index) => {
-    const name =
-        result.swimmer?.full_name ||
-        result.swimmer?.first_name ||
-        '';
+        existingResults.forEach((result, index) => {
+            const name =
+                result.swimmer?.full_name ||
+                result.swimmer?.first_name ||
+                '';
 
-    const key = result.event_url && name && result.time
-        ? createResultId(
-            result.event_url,
-            name,
-            result.birth_year,
-            result.time
-        )
-        : result.result_id || `existing_${index}`;
+            const key = result.event_url && name && result.time
+                ? createResultId(
+                    result.event_url,
+                    name,
+                    result.birth_year,
+                    result.time
+                )
+                : result.result_id || `existing_${index}`;
 
-    const previous = resultsMap.get(key);
+            const previous = resultsMap.get(key);
 
-    const mergedResult = {
-        ...(previous || {}),
-        ...result,
-        result_id: key,
-        birth_year:
-            result.birth_year ||
-            previous?.birth_year ||
-            null
-    };
+            const mergedResult = {
+                ...(previous || {}),
+                ...result,
+                result_id: key,
+                birth_year:
+                    result.birth_year ||
+                    previous?.birth_year ||
+                    null
+            };
 
-    resultsMap.set(key, mergedResult);
-});
+            resultsMap.set(key, mergedResult);
+        });
 
-        const competitionMetadata = [];
+        const existingMetadata = fs.existsSync(METADATA_PATH)
+            ? JSON.parse(fs.readFileSync(METADATA_PATH, 'utf8'))
+         : [];
+
+        const competitionMetadata = [...existingMetadata];
+        
         let scanHadErrors = false;
 
         browser = await chromium.launch({
@@ -344,17 +371,61 @@ existingResults.forEach((result, index) => {
 
         const page = await browser.newPage();
 
+        // התאריך המקומי של המחשב
+        const today = new Date();
+
+        const todayString = [
+            today.getFullYear(),
+            String(today.getMonth() + 1).padStart(2, '0'),
+            String(today.getDate()).padStart(2, '0')
+        ].join('-');
+
+        // --------------------------------------------------
+        // מעבר על התחרויות
+        // --------------------------------------------------
         for (let i = 0; i < competitions.length; i++) {
             const comp = competitions[i];
-
             const compTitle = comp.title || 'תחרות Loglig';
+
+            // --------------------------------------------------
+            // בדיקת תאריך התחרות
+            // --------------------------------------------------
+
+            const competitionDateText =
+                extractDateText(compTitle) ||
+                comp.date ||
+                comp.competition_date ||
+                null;
+
+            const competitionDate = convertDate(
+                competitionDateText
+            );
+
+            // מדלגים רק על תחרות שתאריך קיומה בעתיד
+            // תחרות שהתקיימה או מתקיימת היום תיסרק
+            if (
+                competitionDate &&
+                competitionDate > todayString
+            ) {
+                console.log(
+                    `\n[${i + 1}/${competitions.length}] ${compTitle}`
+                );
+
+                console.log(
+                    `  התחרות עדיין בעתיד (${competitionDate}). מדלג עד שתגיע.`
+                );
+
+                continue;
+            }
 
             console.log(
                 `\n[${i + 1}/${competitions.length}] סורק: ${compTitle}`
             );
 
             try {
+                // --------------------------------------------------
                 // שלב א': זיהוי קישורי התחרות והתקנון
+                // --------------------------------------------------
 
                 let logligUrl = comp.logligUrl || null;
                 let regulationUrl = comp.regulationUrl || null;
@@ -370,10 +441,14 @@ existingResults.forEach((result, index) => {
                 let competitionPageText = '';
                 let regulationText = '';
 
+                // --------------------------------------------------
                 // שלב ב': קריאת התקנון
+                // --------------------------------------------------
 
                 if (regulationUrl) {
-                    console.log('  נמצא קישור לתקנון בקובץ התחרויות.');
+                    console.log(
+                        '  נמצא קישור לתקנון בקובץ התחרויות.'
+                    );
 
                     regulationText = await readRegulationPdf(
                         regulationUrl,
@@ -381,7 +456,9 @@ existingResults.forEach((result, index) => {
                     );
                 }
 
+                // --------------------------------------------------
                 // שלב ג': פתיחת עמוד התחרות
+                // --------------------------------------------------
 
                 let events = [];
 
@@ -392,11 +469,24 @@ existingResults.forEach((result, index) => {
                             timeout: 30000
                         });
 
+                        // המתנה לטעינת קישורי המשחים
+                        await page.waitForSelector(
+                            'a.resultsModal',
+                            {
+                                timeout: 10000
+                            }
+                        ).catch(() => {
+                            console.log(
+                                '  המשחים עדיין לא נטענו בעמוד.'
+                            );
+                        });
+
                         competitionPageText = await page
                             .locator('body')
                             .innerText()
                             .catch(() => '');
 
+                        // אם אין תקנון, מחפשים קישור לתקנון בעמוד
                         if (!regulationText) {
                             const regulationLinks = await page
                                 .locator('a[href*="ShowLeagueDoc"]')
@@ -418,7 +508,9 @@ existingResults.forEach((result, index) => {
                             }
                         }
 
+                        // --------------------------------------------------
                         // שלב ד': איתור המשחים
+                        // --------------------------------------------------
 
                         events = await page.evaluate(() => {
                             const links = Array.from(
@@ -467,13 +559,9 @@ existingResults.forEach((result, index) => {
                     );
                 }
 
+                // --------------------------------------------------
                 // שלב ה': שמירת מידע על התחרות
-
-                const competitionDateText =
-                    extractDateText(compTitle) ||
-                    comp.date ||
-                    comp.competition_date ||
-                    null;
+                // --------------------------------------------------
 
                 const competitionPoolInfo = getPoolLengthFromRules({
                     regulationText,
@@ -507,13 +595,18 @@ existingResults.forEach((result, index) => {
                         null,
 
                     pool_length: competitionPoolInfo.poolLength,
+
                     pool_length_reason: competitionPoolInfo.reason,
 
                     status: competitionStatus,
+
                     events_found: events.length,
+
                     last_checked: new Date().toISOString()
                 });
 
+                // אם עדיין אין משחים, התחרות תישמר כ-no_results_yet
+                // בהרצה הבאה היא תיטען שוב מקובץ התחרויות ותיבדק מחדש
                 if (events.length === 0) {
                     console.log(
                         '  לא נמצאו משחים עם קישורי תוצאות.'
@@ -528,7 +621,9 @@ existingResults.forEach((result, index) => {
 
                 console.log(`  נמצאו ${events.length} משחים.`);
 
+                // --------------------------------------------------
                 // שלב ו': מעבר על כל המשחים
+                // --------------------------------------------------
 
                 for (const event of events) {
                     if (
@@ -565,7 +660,9 @@ existingResults.forEach((result, index) => {
                             timeout: 30000
                         });
 
+                        // --------------------------------------------------
                         // שלב ז': חילוץ השחיינים
+                        // --------------------------------------------------
 
                         const scrapeData = await page.evaluate(() => {
                             const tables = Array.from(
@@ -625,6 +722,7 @@ existingResults.forEach((result, index) => {
                                         ? (cells[index] || '')
                                         : '';
                                 };
+
                                 const position = getValue('position');
                                 const fullName = getValue('name');
                                 const birthYear = getValue('birthYear');
@@ -662,21 +760,25 @@ existingResults.forEach((result, index) => {
                                 });
                             }
 
-                           return {
-                              results,
-                              tableMissing: false
-                           };
+                            return {
+                                results,
+                                tableMissing: false
+                            };
                         });
 
-                        // קבלת התוצאות והצגת נתוני האבחון ב-Terminal
                         const swimmers = scrapeData.results;
 
                         if (scrapeData.tableMissing) {
-                            console.log('  לא נמצאה טבלת תוצאות. מדלג על המשחה וממשיך.');
+                            console.log(
+                                '  לא נמצאה טבלת תוצאות. מדלג על המשחה וממשיך.'
+                            );
+
                             continue;
                         }
 
+                        // --------------------------------------------------
                         // שלב ח': שמירת התוצאות
+                        // --------------------------------------------------
 
                         for (const swimmer of swimmers) {
                             const swimmerId = createSwimmerId(
@@ -711,15 +813,19 @@ existingResults.forEach((result, index) => {
                                 },
 
                                 discipline: event.discipline,
+
                                 category: event.category,
 
                                 pool_length: poolLength,
 
                                 time: swimmer.time,
+
                                 points: swimmer.aquaPoints,
+
                                 position: swimmer.position,
 
                                 heat: swimmer.heat,
+
                                 lane: swimmer.lane,
 
                                 competition: compTitle,
@@ -734,14 +840,15 @@ existingResults.forEach((result, index) => {
 
                             const existingResult = resultsMap.get(resultId);
 
-resultsMap.set(resultId, {
-    ...(existingResult || {}),
-    ...resultObject,
-    birth_year:
-        resultObject.birth_year ||
-        existingResult?.birth_year ||
-        null
-});
+                            resultsMap.set(resultId, {
+                                ...(existingResult || {}),
+                                ...resultObject,
+
+                                birth_year:
+                                    resultObject.birth_year ||
+                                    existingResult?.birth_year ||
+                                    null
+                            });
                         }
 
                         console.log(
@@ -758,19 +865,22 @@ resultsMap.set(resultId, {
 
             } catch (competitionError) {
                 scanHadErrors = true;
+
                 console.log(
                     `שגיאה בתחרות ${compTitle}: ${competitionError.message}`
                 );
             }
         }
 
+        // --------------------------------------------------
         // שלב ט': שמירת התוצאות המעודכנות
+        // --------------------------------------------------
 
         const allResults = Array.from(resultsMap.values());
 
         if (scanHadErrors) {
             throw new Error(
-             'הסריקה נכשלה בחלק מהמשחים. הקבצים הקיימים לא יעודכנו.'
+                'הסריקה נכשלה בחלק מהמשחים. הקבצים הקיימים לא יעודכנו.'
             );
         }
 
@@ -780,15 +890,26 @@ resultsMap.set(resultId, {
 
         safeWriteJson(RESULTS_PATH, allResults);
 
-        // שלב י': שמירת מידע על כל התחרויות
+        // --------------------------------------------------
+        // שלב י': שמירת מידע על התחרויות
+        // --------------------------------------------------
 
         safeWriteJson(METADATA_PATH, competitionMetadata);
 
         console.log('\n================================');
         console.log('הסריקה הסתיימה!');
-        console.log(`תוצאות שהיו קיימות: ${existingResults.length}`);
-        console.log(`תוצאות לאחר העדכון: ${allResults.length}`);
-        console.log(`תחרויות שנשמרו: ${competitionMetadata.length}`);
+
+        console.log(
+            `תוצאות שהיו קיימות: ${existingResults.length}`
+        );
+
+        console.log(
+            `תוצאות לאחר העדכון: ${allResults.length}`
+        );
+
+        console.log(
+            `תחרויות שנשמרו: ${competitionMetadata.length}`
+        );
 
         console.log(
             `תחרויות ללא עמוד תוצאות: ${
@@ -812,6 +933,7 @@ resultsMap.set(resultId, {
 
     } catch (error) {
         console.error('שגיאה כללית:', error.message);
+
         process.exitCode = 1;
 
     } finally {
@@ -820,5 +942,9 @@ resultsMap.set(resultId, {
         }
     }
 }
+
+// --------------------------------------------------
+// הפעלת הסורק
+// --------------------------------------------------
 
 scrapeLogligResults();

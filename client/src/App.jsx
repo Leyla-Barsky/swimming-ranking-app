@@ -43,8 +43,7 @@ function getPoolKey(item) {
     return String(item.pool_length);
   }
 
-  const competition = item.competition || '';
-  return competition.includes('50') ? '50' : '25';
+  return '25';
 }
 
 // זיהוי שחיין לפי מזהה ייחודי

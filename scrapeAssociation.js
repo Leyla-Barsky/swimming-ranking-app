@@ -3,7 +3,10 @@ const axios = require('axios');
 const cheerio = require('cheerio');
 const fs = require('fs');
 
-// המרת כתובת iframe לכתובת מלאה
+const ASSOCIATION_FILE = 'association_competitions.json';
+const LOGLIG_FILE = 'loglig_competitions.json';
+const CALENDAR_URL = 'https://isr.org.il/Competitions.ASP';
+
 function makeAbsoluteUrl(src, pageUrl) {
     try {
         return new URL(src, pageUrl).href;
@@ -12,20 +15,14 @@ function makeAbsoluteUrl(src, pageUrl) {
     }
 }
 
-// בדיקה האם זו כתובת של תקנון PDF
 function isRegulationUrl(url) {
-    if (!url) return false;
-
-    return url.includes('ShowLeagueDoc');
+    return !!url && url.includes('ShowLeagueDoc');
 }
 
-// בדיקה האם זו כתובת Loglig של עמוד תחרות
 function isCompetitionUrl(url) {
     if (!url) return false;
-
     try {
         const parsedUrl = new URL(url);
-
         return (
             parsedUrl.hostname.includes('loglig.com') &&
             !isRegulationUrl(url) &&
@@ -36,20 +33,81 @@ function isCompetitionUrl(url) {
     }
 }
 
-async function scrapeAssociationIframes() {
-    try {
-        if (!fs.existsSync('association_competitions.json')) {
-            console.log('קובץ association_competitions.json לא נמצא.');
+async function discoverAssociationCompetitions() {
+    console.log('מחפש תחרויות חדשות בלוח איגוד השחייה...');
+
+    const response = await axios.get(CALENDAR_URL, {
+        headers: {
+            'User-Agent': 'Mozilla/5.0'
+        },
+        timeout: 30000
+    });
+
+    const $ = cheerio.load(response.data);
+    const discovered = new Map();
+
+    $('a[href*="compID"]').each((index, element) => {
+        const href = $(element).attr('href');
+        const url = makeAbsoluteUrl(href, CALENDAR_URL);
+
+        if (!url) return;
+
+        let id;
+        try {
+            id = Number(new URL(url).searchParams.get('compID'));
+        } catch {
             return;
         }
 
-        const competitions = JSON.parse(
-            fs.readFileSync('association_competitions.json', 'utf-8')
-        );
+        const title = $(element).text().trim();
 
-        console.log(
-            `נטענו ${competitions.length} תחרויות. מחפש קישורי Loglig ותקנונים...`
-        );
+        if (!id || !title) return;
+
+        discovered.set(id, {
+            id,
+            title,
+            url,
+            source: 'ISR_Association'
+        });
+    });
+
+    const existing = fs.existsSync(ASSOCIATION_FILE)
+        ? JSON.parse(fs.readFileSync(ASSOCIATION_FILE, 'utf8'))
+        : [];
+
+    const merged = new Map();
+
+    for (const comp of existing) {
+        merged.set(Number(comp.id), comp);
+    }
+
+    for (const comp of discovered.values()) {
+        const old = merged.get(comp.id) || {};
+        merged.set(comp.id, {
+            ...old,
+            ...comp
+        });
+    }
+
+    const competitions = [...merged.values()];
+
+    fs.writeFileSync(
+        ASSOCIATION_FILE,
+        JSON.stringify(competitions, null, 2),
+        'utf8'
+    );
+
+    console.log(`נמצאו ${discovered.size} תחרויות בלוח.`);
+    console.log(`סה"כ ${competitions.length} תחרויות ברשימה המאוחדת.`);
+
+    return competitions;
+}
+
+async function scrapeAssociationIframes() {
+    try {
+        const competitions = await discoverAssociationCompetitions();
+
+        console.log('מחפש קישורי Loglig ותקנונים...');
 
         const logligCompetitions = [];
 
@@ -57,9 +115,7 @@ async function scrapeAssociationIframes() {
             const comp = competitions[i];
 
             try {
-                console.log(
-                    `\n[${i + 1}/${competitions.length}] ${comp.title}`
-                );
+                console.log(`\n[${i + 1}/${competitions.length}] ${comp.title}`);
 
                 const response = await axios.get(comp.url, {
                     headers: {
@@ -71,130 +127,94 @@ async function scrapeAssociationIframes() {
 
                 const $ = cheerio.load(response.data);
 
-                // שלב א': חיפוש קישור לתקנון
                 const regulationLinks = [];
-
                 $('a[href*="ShowLeagueDoc"]').each((index, element) => {
                     const href = $(element).attr('href');
-
-                    const absoluteUrl = makeAbsoluteUrl(
-                        href,
-                        comp.url
-                    );
-
-                    if (
-                        absoluteUrl &&
-                        !regulationLinks.includes(absoluteUrl)
-                    ) {
+                    const absoluteUrl = makeAbsoluteUrl(href, comp.url);
+                    if (absoluteUrl && !regulationLinks.includes(absoluteUrl)) {
                         regulationLinks.push(absoluteUrl);
                     }
                 });
 
-                // שלב ב': חיפוש כל ה-iframes בעמוד
                 const iframeLinks = [];
-
                 $('iframe').each((index, element) => {
                     const src = $(element).attr('src');
-
                     if (!src) return;
 
-                    const absoluteUrl = makeAbsoluteUrl(
-                        src,
-                        comp.url
-                    );
-
-                    if (
-                        absoluteUrl &&
-                        !iframeLinks.includes(absoluteUrl)
-                    ) {
+                    const absoluteUrl = makeAbsoluteUrl(src, comp.url);
+                    if (absoluteUrl && !iframeLinks.includes(absoluteUrl)) {
                         iframeLinks.push(absoluteUrl);
                     }
                 });
 
-                // שלב ג': הפרדה בין עמודי תחרות לבין תקנונים
-                const competitionUrls = iframeLinks.filter(
-                    isCompetitionUrl
-                );
+                const competitionUrls = iframeLinks.filter(isCompetitionUrl);
+                const iframeRegulations = iframeLinks.filter(isRegulationUrl);
 
-                const iframeRegulations = iframeLinks.filter(
-                    isRegulationUrl
-                );
-
-                // אם לא נמצא קישור תקנון רגיל,
-                // נבדוק אם התקנון נמצא בתוך iframe.
                 const regulationUrl =
-                    regulationLinks[0] ||
-                    iframeRegulations[0] ||
-                    null;
+                    regulationLinks[0] || iframeRegulations[0] || null;
 
-                // בוחרים רק iframe שהוא עמוד תחרות אמיתי
                 const logligUrl = competitionUrls[0] || null;
 
-                if (logligUrl) {
-                    console.log('  נמצא עמוד תחרות Loglig.');
-                } else {
-                    console.log('  לא נמצא iframe של עמוד תחרות.');
-                }
+                if (logligUrl) console.log('  נמצא עמוד תחרות Loglig.');
+                if (regulationUrl) console.log('  נמצא קישור לתקנון.');
 
-                if (regulationUrl) {
-                    console.log('  נמצא קישור לתקנון.');
-                } else {
-                    console.log('  לא נמצא קישור לתקנון.');
-                }
-
-                // שומרים את התחרות גם אם נמצא רק תקנון.
-                // כך לא נאבד מידע על תחרויות שעדיין אין להן תוצאות.
                 if (logligUrl || regulationUrl) {
                     logligCompetitions.push({
                         ...comp,
                         associationUrl: comp.url,
-                        logligUrl: competitionUrls[0] || null,
-                        regulationUrl: regulationLinks[0] || iframeRegulations[0] || null,
+                        logligUrl,
+                        regulationUrl,
                         source: 'Loglig_Iframe'
                     });
                 }
-
             } catch (err) {
-                console.log(
-                    `  שגיאה בקריאת התחרות: ${err.message}`
-                );
+                console.log(`  שגיאה בקריאת התחרות: ${err.message}`);
             }
         }
 
-        console.log('\n================================');
-        console.log('סריקת קישורי התחרויות הסתיימה!');
-        console.log(
-            `נמצאו ${logligCompetitions.length} תחרויות עם קישור Loglig או תקנון.`
-        );
+        const existingLoglig = fs.existsSync(LOGLIG_FILE)
+            ? JSON.parse(fs.readFileSync(LOGLIG_FILE, 'utf8'))
+            : [];
 
-        const competitionsWithResults = logligCompetitions.filter(
-            comp => comp.logligUrl
-        ).length;
+        const mergedLoglig = new Map();
 
-        const competitionsWithRegulations = logligCompetitions.filter(
-            comp => comp.regulationUrl
-        ).length;
+        for (const comp of existingLoglig) {
+            const key = comp.id != null
+                ? String(comp.id)
+                : comp.associationUrl || comp.url;
 
-        console.log(
-            `עמודי תחרות: ${competitionsWithResults}`
-        );
+            if (key) mergedLoglig.set(key, comp);
+        }
 
-        console.log(
-            `תקנונים: ${competitionsWithRegulations}`
-        );
+        for (const comp of logligCompetitions) {
+            const key = comp.id != null
+                ? String(comp.id)
+                : comp.associationUrl || comp.url;
 
-        // שמירת הקישורים לקובץ
+            const old = mergedLoglig.get(key) || {};
+
+            mergedLoglig.set(key, {
+                ...old,
+                ...comp,
+                logligUrl: comp.logligUrl || old.logligUrl || null,
+                regulationUrl: comp.regulationUrl || old.regulationUrl || null
+            });
+        }
+
+        const finalCompetitions = [...mergedLoglig.values()];
+
         fs.writeFileSync(
-            'loglig_competitions.json',
-            JSON.stringify(logligCompetitions, null, 2),
-            'utf-8'
+            LOGLIG_FILE,
+            JSON.stringify(finalCompetitions, null, 2),
+            'utf8'
         );
 
-        console.log(
-            'הקישורים נשמרו בהצלחה בקובץ loglig_competitions.json!'
-        );
+        console.log('\n================================');
+        console.log('סריקת התחרויות הסתיימה!');
+        console.log(`תחרויות שנבדקו: ${competitions.length}`);
+        console.log(`תחרויות עם קישור חדש שנמצא: ${logligCompetitions.length}`);
+        console.log(`סה"כ רשומות בקובץ Loglig: ${finalCompetitions.length}`);
         console.log('================================');
-
     } catch (error) {
         console.error('שגיאה בסריקה:', error.message);
     }

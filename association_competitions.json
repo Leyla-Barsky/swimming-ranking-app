@@ -406,5 +406,533 @@
     "title": "אליפות ישראל \"ארנה\" קית 2027 למאסטרס",
     "url": "https://isr.org.il/comp.asp?compID=16889",
     "source": "ISR_Association"
+  },
+  {
+    "id": 16845,
+    "title": "ליגה אזורית וייסגל - 09/10/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16845",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16846,
+    "title": "ליגה מס 1 קרית ביאליק - חורף 26 - 09/10/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16846",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16847,
+    "title": "ליגה צעירים 1 בת ים - 09/10/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16847",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16848,
+    "title": "לידה אזורי עמק חפר 1 - 09/10/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16848",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16849,
+    "title": "תחרות ליגה מספר1 של הפועל ירושלים - 15/10/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16849",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16850,
+    "title": "ליגת נוער ובוגרים הפועל פ\"ת - 16/10/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16850",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16851,
+    "title": "ליגה 1 שוהם - 16/10/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16851",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16852,
+    "title": "תחרות ליגה 1 - ראשון לציון - 16/10/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16852",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16896,
+    "title": "ליגה נוער ובוגרים 1 פ\"ת - 16/10/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16896",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16924,
+    "title": "ליגה צעירים מחוז דרום- מחזור 1 - 17/10/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16924",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16853,
+    "title": "ליגה הפועל בית שמש - 22/10/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16853",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16854,
+    "title": "תחרות השחייה הארצית ע\"ש גל רודובסקי ועדן נימרי - 23/10/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16854",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16855,
+    "title": "ליגה צפון ועמקים - 1 - 30/10/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16855",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16856,
+    "title": "ליגת HOLMES קריית אונו בשחייה אומנותית - 30/10/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16856",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16857,
+    "title": "ליגה צעירים 1 – פ\"ת - 30/10/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16857",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16858,
+    "title": "ליגה ראשונה \"צעירים\" מכבי ירושלים - 30/10/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16858",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16864,
+    "title": "ליגה צעירים מספר 1 - מכבי חיפה",
+    "url": "https://isr.org.il/comp.asp?compID=16864",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16890,
+    "title": "ליגה אזורית וייסגל 30/10",
+    "url": "https://isr.org.il/comp.asp?compID=16890",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16891,
+    "title": "אליפות אילת הפתוחה 2026 - 05/11/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16891",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16894,
+    "title": "תחרות ליגה מרחקים ארוכים 25 מ' צד דרומי - 06/11/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16894",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16895,
+    "title": "תחרות ליגה מרחקים ארוכים 25 מ' צד צפוני - 06/11/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16895",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16861,
+    "title": "ליגה מרחקים",
+    "url": "https://isr.org.il/comp.asp?compID=16861",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16898,
+    "title": "תחרות ליגה מספר2 של הפועל ירושלים - 12/11/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16898",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16908,
+    "title": "ליגה אזורית וייסגל",
+    "url": "https://isr.org.il/comp.asp?compID=16908",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16910,
+    "title": "ליגה אזורית בני הרצליה - 13/11/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16910",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16881,
+    "title": "משחה חדרה",
+    "url": "https://isr.org.il/comp.asp?compID=16881",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16859,
+    "title": "ליגה מס' 1- צעירים מכבי תל אביב - 13/11/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16859",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16884,
+    "title": "צליחת הכנרת",
+    "url": "https://isr.org.il/comp.asp?compID=16884",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16925,
+    "title": "ליגה נוער ובוגרים מס' 1- קרב רב מחוז דרום - 14/11/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16925",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16905,
+    "title": "ליגה לצעירים אושן 2026",
+    "url": "https://isr.org.il/comp.asp?compID=16905",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16899,
+    "title": "ליגה מספר 2- מכבי ירושלים",
+    "url": "https://isr.org.il/comp.asp?compID=16899",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16902,
+    "title": "ליגה מספר 2 נוער ובוגרים- הפועל בת ים",
+    "url": "https://isr.org.il/comp.asp?compID=16902",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16903,
+    "title": "ליגה אזורית וייסגל",
+    "url": "https://isr.org.il/comp.asp?compID=16903",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16911,
+    "title": "ליגה צעירים מס 2- חורף 26- קרית ביאליק",
+    "url": "https://isr.org.il/comp.asp?compID=16911",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16897,
+    "title": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16897",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16917,
+    "title": "רמת גן מול קרית אונו DUAL MEET - 20/11/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16917",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16926,
+    "title": "ליגה צעירים מחוז דרום- מחזור 2 - 21/11/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16926",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16885,
+    "title": "משחה עמק חפר",
+    "url": "https://isr.org.il/comp.asp?compID=16885",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16901,
+    "title": "ליגה צעירים- הפועל עמק חפר",
+    "url": "https://isr.org.il/comp.asp?compID=16901",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16862,
+    "title": "משחה המילניום ה25",
+    "url": "https://isr.org.il/comp.asp?compID=16862",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16882,
+    "title": "פורט 2 פורט תל אביב",
+    "url": "https://isr.org.il/comp.asp?compID=16882",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16892,
+    "title": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16892",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16906,
+    "title": "ליגה אזורית- כפר תבור",
+    "url": "https://isr.org.il/comp.asp?compID=16906",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16927,
+    "title": "האריות נגד הדובים - 04/12/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16927",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16921,
+    "title": "ליגה מס' 2- צעירים מכבי תל אביב - 04/12/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16921",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16909,
+    "title": "ליגה נוער ובוגרים מס' 2 דרום",
+    "url": "https://isr.org.il/comp.asp?compID=16909",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16860,
+    "title": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16860",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16915,
+    "title": "ליגה ראשונה \"צעירים\" מכבי גני תקווה - 06/12/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16915",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16914,
+    "title": "ליגה דולפין נתניה",
+    "url": "https://isr.org.il/comp.asp?compID=16914",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16900,
+    "title": "ליגה 2 הפועל בת ים",
+    "url": "https://isr.org.il/comp.asp?compID=16900",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16907,
+    "title": "גביע חנוכה רמת השרון",
+    "url": "https://isr.org.il/comp.asp?compID=16907",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16916,
+    "title": "ליגה אזורית וייסגל - 10/12/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16916",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16929,
+    "title": "גביע קרן טנדלר - 10/12/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16929",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16918,
+    "title": "תחרות \"חנוכה\" 2026- אשדוד - 10/12/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16918",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16919,
+    "title": "ליגה איזורית עמק חפר - 11/12/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16919",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16920,
+    "title": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16920",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16912,
+    "title": "ליגה בוגרים מס 2- חורף 26- קרית ביאליק - 11/12/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16912",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16904,
+    "title": "ליגת הפועל ירושלים- וינגייט",
+    "url": "https://isr.org.il/comp.asp?compID=16904",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16923,
+    "title": "אליפות ישראל \"ארנה\" לנוער ובוגרים חורף דצמבר 2026",
+    "url": "https://isr.org.il/comp.asp?compID=16923",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16922,
+    "title": "ליגה 2 שוהם - 01/01/2027",
+    "url": "https://isr.org.il/comp.asp?compID=16922",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16930,
+    "title": "ליגה מס' 2- צעירים מכבי תל אביב - 01/01/2027",
+    "url": "https://isr.org.il/comp.asp?compID=16930",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16928,
+    "title": "ליגה ראשון – הרצליה מחזור 3 - 01/01/2027",
+    "url": "https://isr.org.il/comp.asp?compID=16928",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16934,
+    "title": "ליגה צעירים מחוז דרום- מחזור 3 - 09/01/2027",
+    "url": "https://isr.org.il/comp.asp?compID=16934",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16865,
+    "title": "מוקדמות באזורים לאליפות צעירים",
+    "url": "https://isr.org.il/comp.asp?compID=16865",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16893,
+    "title": "ליגה פתוחה חיפה מס' 2- חורף 27",
+    "url": "https://isr.org.il/comp.asp?compID=16893",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16886,
+    "title": "אליפות ישראל \"ארנה\" בשחייה אמנותית",
+    "url": "https://isr.org.il/comp.asp?compID=16886",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16931,
+    "title": "ליגה מס' 3- צעירים מכבי תל אביב - 05/02/2027",
+    "url": "https://isr.org.il/comp.asp?compID=16931",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16887,
+    "title": "אליפןת ישראל למרחקים ארוכים בבריכות- 3 ק\"מ ו5 ק\"מ",
+    "url": "https://isr.org.il/comp.asp?compID=16887",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16866,
+    "title": "אליפות גילאי 8-10 באזורים- צפון, מרכז, ודרום",
+    "url": "https://isr.org.il/comp.asp?compID=16866",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16913,
+    "title": "אליפות חורף מאסטרס",
+    "url": "https://isr.org.il/comp.asp?compID=16913",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16867,
+    "title": "אליפות ישראל \"ארנה\" חורף 2027 לצעירים",
+    "url": "https://isr.org.il/comp.asp?compID=16867",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16868,
+    "title": "ליגה איגוד בריכה ארוכה",
+    "url": "https://isr.org.il/comp.asp?compID=16868",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16888,
+    "title": "סבב בינ\"ל ואליפות ישראל במים פתוחים",
+    "url": "https://isr.org.il/comp.asp?compID=16888",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16932,
+    "title": "ליגה מס' 4- צעירים מכבי תל אביב - 19/03/2027",
+    "url": "https://isr.org.il/comp.asp?compID=16932",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16869,
+    "title": "אליפות עמק חפר",
+    "url": "https://isr.org.il/comp.asp?compID=16869",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16870,
+    "title": "תחרות בית איל",
+    "url": "https://isr.org.il/comp.asp?compID=16870",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16871,
+    "title": "אליפות הפועל",
+    "url": "https://isr.org.il/comp.asp?compID=16871",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16933,
+    "title": "ליגה מס' 5- צעירים מכבי תל אביב - 23/04/2027",
+    "url": "https://isr.org.il/comp.asp?compID=16933",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16872,
+    "title": "גביע האביב",
+    "url": "https://isr.org.il/comp.asp?compID=16872",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16873,
+    "title": "אליפות ישראל \"ארנה\" וטריילז- משחים אישיים",
+    "url": "https://isr.org.il/comp.asp?compID=16873",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16874,
+    "title": "אליפות הרצליה-בריכה ארוכה",
+    "url": "https://isr.org.il/comp.asp?compID=16874",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16875,
+    "title": "ליגה ארצית קיץ-בריכה ארוכה",
+    "url": "https://isr.org.il/comp.asp?compID=16875",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16876,
+    "title": "מוקדמות אליפות \"ארנה\" ישראל קיץ 2027 צעירים -וינגייט חלק 1",
+    "url": "https://isr.org.il/comp.asp?compID=16876",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16877,
+    "title": "מוקדמות אליפות \"ארנה\" ישראל קיץ 2027 לגילאים צעירים-וינגייט חלק 2",
+    "url": "https://isr.org.il/comp.asp?compID=16877",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16878,
+    "title": "אליפות גילאי 8-10 באזורים- צפון, מרכז, ודרום",
+    "url": "https://isr.org.il/comp.asp?compID=16878",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16879,
+    "title": "אליפות ישראל \"ארנה\" קיץ 2027- לנוער ושליחים בוגרים",
+    "url": "https://isr.org.il/comp.asp?compID=16879",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16880,
+    "title": "אליפות ישראל \"ארנה\" קיץ 2027 לצעירים",
+    "url": "https://isr.org.il/comp.asp?compID=16880",
+    "source": "ISR_Association"
+  },
+  {
+    "id": 16889,
+    "title": "אליפות ישראל \"ארנה\" קית 2027 למאסטרס",
+    "url": "https://isr.org.il/comp.asp?compID=16889",
+    "source": "ISR_Association"
   }
 ]
