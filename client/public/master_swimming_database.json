@@ -521922,5 +521922,239 @@
     "competition_date": "2026-11-14",
     "source": "Loglig",
     "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/84977?isModal=True&showCategories=True"
+  },
+  {
+    "result_id": "e204067b6bab0be3d5dd48f4ba97508f445db775",
+    "swimmer_id": "7e73450576b8657bb56b603f68effbe8bfcf39c0",
+    "swimmer": {
+      "first_name": "Michael Pastersky",
+      "last_name": "",
+      "full_name": "Michael Pastersky"
+    },
+    "gender": "בנים",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "הפועל ירושלים"
+    },
+    "discipline": "50 חופשי",
+    "category": "גברים 9-99",
+    "pool_length": "25",
+    "time": "00:47.17",
+    "points": 75,
+    "position": "25",
+    "heat": "2",
+    "lane": "3",
+    "competition": "תחרות ליגה מספר2 של הפועל ירושלים - 12/11/2026",
+    "competition_date": "2026-11-12",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85840?isModal=True"
+  },
+  {
+    "result_id": "33f00ed5e95c576ca572a0605f1906223abfc539",
+    "swimmer_id": "eb63b41e26fc51ae1d814be8e4de8b0e95977605",
+    "swimmer": {
+      "first_name": "אלה אופיר",
+      "last_name": "",
+      "full_name": "אלה אופיר"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "הפועל באר טוביה"
+    },
+    "discipline": "50 חזה",
+    "category": "בנות 12-15",
+    "pool_length": "50",
+    "time": "00:00.19",
+    "points": null,
+    "position": "1",
+    "heat": "1",
+    "lane": "4",
+    "competition": "משחה המילניום ה25",
+    "competition_date": "2026-11-26",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/86397?isModal=True"
+  },
+  {
+    "result_id": "6b14db8bea9fa9a7bc1e75a343ae713353de163b",
+    "swimmer_id": "600a2cb7d74a90ba9848f9427e0c1c913869c43d",
+    "swimmer": {
+      "first_name": "זוהר קופליאנסקי",
+      "last_name": "",
+      "full_name": "זוהר קופליאנסקי"
+    },
+    "gender": "בנות",
+    "birth_year": "2013",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 חזה",
+    "category": "בנות 12-15",
+    "pool_length": "50",
+    "time": "00:20.00",
+    "points": 2854,
+    "position": "6",
+    "heat": "1",
+    "lane": "3",
+    "competition": "משחה המילניום ה25",
+    "competition_date": "2026-11-26",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/86397?isModal=True"
+  },
+  {
+    "result_id": "190af67ce5431b63e653845f27938314ff815629",
+    "swimmer_id": "98a6ec72c452847c8b2e5eb03baeedb78be4bc66",
+    "swimmer": {
+      "first_name": "סוזאן דוויק",
+      "last_name": "",
+      "full_name": "סוזאן דוויק"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "הפועל אקווה נוף הגליל"
+    },
+    "discipline": "50 חזה",
+    "category": "בנות 12-15",
+    "pool_length": "50",
+    "time": "00:23.00",
+    "points": 1876,
+    "position": "7",
+    "heat": "1",
+    "lane": "5",
+    "competition": "משחה המילניום ה25",
+    "competition_date": "2026-11-26",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/86397?isModal=True"
+  },
+  {
+    "result_id": "791e583a44a49f2b9f20b8e4eb413fc6e4470980",
+    "swimmer_id": "98ab2c46750389a2ed338f1a3c31cd97c37604cf",
+    "swimmer": {
+      "first_name": "מעיין תורג'מן",
+      "last_name": "",
+      "full_name": "מעיין תורג'מן"
+    },
+    "gender": "בנות",
+    "birth_year": "2013",
+    "club": {
+      "name_he": "מועדון שחייה כפר תבור"
+    },
+    "discipline": "50 חזה",
+    "category": "בנות 12-15",
+    "pool_length": "50",
+    "time": "00:36.00",
+    "points": 489,
+    "position": "8",
+    "heat": "1",
+    "lane": "1",
+    "competition": "משחה המילניום ה25",
+    "competition_date": "2026-11-26",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/86397?isModal=True"
+  },
+  {
+    "result_id": "e56e512c1db5a4d64d0fe776d686e6fd20d9d14d",
+    "swimmer_id": "4c72b648780084ef12e87e6ca0c9ee7ea9d10719",
+    "swimmer": {
+      "first_name": "גיא מירונוב",
+      "last_name": "",
+      "full_name": "גיא מירונוב"
+    },
+    "gender": "בנים",
+    "birth_year": "2007",
+    "club": {
+      "name_he": "הפועל דולפין נתניה"
+    },
+    "discipline": "100 חופשי",
+    "category": "גברים 16-99",
+    "pool_length": "50",
+    "time": "00:57.37",
+    "points": 477,
+    "position": "85",
+    "heat": "16",
+    "lane": "1",
+    "competition": "משחה המילניום ה25",
+    "competition_date": "2026-11-27",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/86357?isModal=True"
+  },
+  {
+    "result_id": "a80f3f9491fa1326dd42f616455fb38f0607712f",
+    "swimmer_id": "a15dcc72a584964e9f6c592bb2429be5f34886aa",
+    "swimmer": {
+      "first_name": "יהודה גבאי",
+      "last_name": "",
+      "full_name": "יהודה גבאי"
+    },
+    "gender": "לא ידוע",
+    "birth_year": "2012",
+    "club": {
+      "name_he": "מועדון שחייה כפר תבור"
+    },
+    "discipline": "200 חופשי",
+    "category": "שומרי שבת מיקס",
+    "pool_length": "50",
+    "time": "01:13.25",
+    "points": 2439,
+    "position": "1",
+    "heat": "2",
+    "lane": "2",
+    "competition": "משחה המילניום ה25",
+    "competition_date": "2026-11-27",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/88711?isModal=True"
+  },
+  {
+    "result_id": "5d994841176bef8c4eee81842b7faa3cffed6843",
+    "swimmer_id": "582f227eb23181e12d590a7a365835b36e758bb5",
+    "swimmer": {
+      "first_name": "נועם מלול",
+      "last_name": "",
+      "full_name": "נועם מלול"
+    },
+    "gender": "לא ידוע",
+    "birth_year": "2010",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "200 חופשי",
+    "category": "שומרי שבת מיקס",
+    "pool_length": "50",
+    "time": "02:10.24",
+    "points": 434,
+    "position": "2",
+    "heat": "2",
+    "lane": "1",
+    "competition": "משחה המילניום ה25",
+    "competition_date": "2026-11-27",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/88711?isModal=True"
+  },
+  {
+    "result_id": "d9906eda4ec0483deb182f6e157412a2d0653235",
+    "swimmer_id": "cf602c8904eb15ded7b34d6c0222000fb6a276f3",
+    "swimmer": {
+      "first_name": "כליל שריד",
+      "last_name": "",
+      "full_name": "כליל שריד"
+    },
+    "gender": "לא ידוע",
+    "birth_year": "2012",
+    "club": {
+      "name_he": "מכבי שוהם"
+    },
+    "discipline": "200 חופשי",
+    "category": "שומרי שבת מיקס",
+    "pool_length": "50",
+    "time": "02:36.66",
+    "points": 349,
+    "position": "3",
+    "heat": "1",
+    "lane": "1",
+    "competition": "משחה המילניום ה25",
+    "competition_date": "2026-11-27",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/88711?isModal=True"
   }
 ]
