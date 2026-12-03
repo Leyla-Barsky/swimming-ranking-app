@@ -961,5 +961,14 @@
     "associationUrl": "https://isr.org.il/comp.asp?compID=16933",
     "logligUrl": "https://loglig.com:2053/LeagueTable/AthleticsDisciplines/16321",
     "regulationUrl": null
+  },
+  {
+    "id": 16935,
+    "title": "תחרות בקרה לאליפות - בת ים - 11/12/2026",
+    "url": "https://isr.org.il/comp.asp?compID=16935",
+    "source": "Loglig_Iframe",
+    "associationUrl": "https://isr.org.il/comp.asp?compID=16935",
+    "logligUrl": "https://loglig.com:2053/LeagueTable/AthleticsDisciplines/16136",
+    "regulationUrl": null
   }
 ]
