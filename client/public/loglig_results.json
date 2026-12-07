@@ -353991,14 +353991,14 @@
   },
   {
     "result_id": "214863fdf3d0feb4510f99423727b87dfc176038",
-    "swimmer_id": "3a34ddd55bc6c25aa33dacc64bca0a17d388393e",
+    "swimmer_id": "73f0c9850468a149a12d47e76d18a9409899aef1",
     "swimmer": {
       "first_name": "בן נבו",
       "last_name": "",
       "full_name": "בן נבו"
     },
     "gender": "בנים",
-    "birth_year": "2018",
+    "birth_year": "2014",
     "club": {
       "name_he": "מכבי לידר גני תקווה"
     },
@@ -518126,5 +518126,5725 @@
     "competition_date": "2026-11-27",
     "source": "Loglig",
     "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/88711?isModal=True"
+  },
+  {
+    "result_id": "d069feb5bbc9ef78dddca23ebd39e9e02728f5c1",
+    "swimmer_id": "cb4175dcea5967797693d3b6090df07c86836970",
+    "swimmer": {
+      "first_name": "קרן רומם",
+      "last_name": "",
+      "full_name": "קרן רומם"
+    },
+    "gender": "בנות",
+    "birth_year": "2011",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:32.65",
+    "points": 461,
+    "position": "1",
+    "heat": "9",
+    "lane": "4",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "04aac5de278fbc277bc97e4a40503dd85bbda59c",
+    "swimmer_id": "416efb81b83b5cb2c12aecfac1fc61f3cf888827",
+    "swimmer": {
+      "first_name": "סופיה סביץ",
+      "last_name": "",
+      "full_name": "סופיה סביץ"
+    },
+    "gender": "בנות",
+    "birth_year": "2011",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:33.11",
+    "points": 442,
+    "position": "2",
+    "heat": "9",
+    "lane": "5",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "82cff135918d7419a21626b6f5da8263fb708682",
+    "swimmer_id": "8f83c4c33674b9f956ce897474fa7ccdbe0f980d",
+    "swimmer": {
+      "first_name": "יובל סהר",
+      "last_name": "",
+      "full_name": "יובל סהר"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:33.61",
+    "points": 423,
+    "position": "3",
+    "heat": "9",
+    "lane": "6",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "6cf2cc9894b2a8717380713677f632fa0aab6e65",
+    "swimmer_id": "d9e2d6573858e7f9868b93cfbe85da3dc8737e6d",
+    "swimmer": {
+      "first_name": "אליאן מלמד",
+      "last_name": "",
+      "full_name": "אליאן מלמד"
+    },
+    "gender": "בנות",
+    "birth_year": "2013",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:34.22",
+    "points": 400,
+    "position": "4",
+    "heat": "9",
+    "lane": "7",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "50765b5b1552179d73144b0da93c4658f58d0b3a",
+    "swimmer_id": "574256d7eebac3ec062cd878e4247ce7db8ac3a7",
+    "swimmer": {
+      "first_name": "אליזבט קריב",
+      "last_name": "",
+      "full_name": "אליזבט קריב"
+    },
+    "gender": "בנות",
+    "birth_year": "2012",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:34.78",
+    "points": 381,
+    "position": "5",
+    "heat": "9",
+    "lane": "2",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "014135f6757b5f7895e19192273a54361db482b9",
+    "swimmer_id": "32143bf3d2efe35e9ff47b01a2d33aab36ec5a67",
+    "swimmer": {
+      "first_name": "מאיה סול",
+      "last_name": "",
+      "full_name": "מאיה סול"
+    },
+    "gender": "בנות",
+    "birth_year": "2011",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:35.38",
+    "points": 362,
+    "position": "6",
+    "heat": "9",
+    "lane": "3",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "54384ffa66ef472b214dda939992e19580dc870c",
+    "swimmer_id": "65067c1304ade4ff5672af3c0f37713a1100a658",
+    "swimmer": {
+      "first_name": "קרן דרור",
+      "last_name": "",
+      "full_name": "קרן דרור"
+    },
+    "gender": "בנות",
+    "birth_year": "2012",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:36.70",
+    "points": 324,
+    "position": "7",
+    "heat": "9",
+    "lane": "8",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "4c93d007703528c35df325e21cf017c9b9ee25a2",
+    "swimmer_id": "52c96d7730e2952dfb6fb9ba70b317185b9c29b7",
+    "swimmer": {
+      "first_name": "נטלי גרונאו",
+      "last_name": "",
+      "full_name": "נטלי גרונאו"
+    },
+    "gender": "בנות",
+    "birth_year": "2011",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:36.92",
+    "points": 319,
+    "position": "8",
+    "heat": "9",
+    "lane": "1",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "b5ea9a97ece3d8cde8ea7c0569698f579c8de14a",
+    "swimmer_id": "f7d4a1f0ab8cf6d05765430e40a4955083b78cf8",
+    "swimmer": {
+      "first_name": "אריאל מרום",
+      "last_name": "",
+      "full_name": "אריאל מרום"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:37.12",
+    "points": 313,
+    "position": "9",
+    "heat": "5",
+    "lane": "2",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "b65cc3ea8018316797207fe1b74852527c0aef24",
+    "swimmer_id": "b154ed1cb465578542fd49f854bb0df79d1b72d3",
+    "swimmer": {
+      "first_name": "אור אשר",
+      "last_name": "",
+      "full_name": "אור אשר"
+    },
+    "gender": "בנות",
+    "birth_year": "2013",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:37.97",
+    "points": 293,
+    "position": "10",
+    "heat": "8",
+    "lane": "2",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "816ebe9d00c318be58a216bf510f3cba13e27bfe",
+    "swimmer_id": "1e995e355e563e8a4670ba24af7b746af2865076",
+    "swimmer": {
+      "first_name": "חייפץ רוני",
+      "last_name": "",
+      "full_name": "חייפץ רוני"
+    },
+    "gender": "בנות",
+    "birth_year": "2013",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:38.78",
+    "points": 275,
+    "position": "11",
+    "heat": "8",
+    "lane": "8",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "4a766fb40ee5d020b27c4a8ca6d66bd65482609d",
+    "swimmer_id": "5c57c2fa99aa5e9001de9f351ed9a91a76aa6846",
+    "swimmer": {
+      "first_name": "אריאל אקופיאן",
+      "last_name": "",
+      "full_name": "אריאל אקופיאן"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:39.03",
+    "points": 270,
+    "position": "12",
+    "heat": "8",
+    "lane": "1",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "84f0e088bae6dd3c704aa34f85cec3e7df3009cb",
+    "swimmer_id": "21ccc41ff98b276e3b8d792c7b35fde0c7b268ab",
+    "swimmer": {
+      "first_name": "אווה מינביץ",
+      "last_name": "",
+      "full_name": "אווה מינביץ"
+    },
+    "gender": "בנות",
+    "birth_year": "2013",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:39.22",
+    "points": 266,
+    "position": "13",
+    "heat": "8",
+    "lane": "7",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "f08fe5813f6b4753366cc3aaa275be1f7e0078a8",
+    "swimmer_id": "924e9697562b4eaedd3c2a2a96f2c321637c275e",
+    "swimmer": {
+      "first_name": "אלכסנדרה (סשה) ליבמן",
+      "last_name": "",
+      "full_name": "אלכסנדרה (סשה) ליבמן"
+    },
+    "gender": "בנות",
+    "birth_year": "2013",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:39.41",
+    "points": 262,
+    "position": "14",
+    "heat": "8",
+    "lane": "4",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "dd6ebc97acfc4e47f58d78cb422d8ff9c603bc0e",
+    "swimmer_id": "05e0cc1587ebced3039e5793d029ab7201e97f96",
+    "swimmer": {
+      "first_name": "יובל רז",
+      "last_name": "",
+      "full_name": "יובל רז"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:39.67",
+    "points": 257,
+    "position": "15",
+    "heat": "8",
+    "lane": "6",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "55cd2548be158167eaa5b870fcc72f7c50688851",
+    "swimmer_id": "3feec3d903040f87f66d169ec17a65d673f29e98",
+    "swimmer": {
+      "first_name": "מריה אלכסנדרה רוסישוילי",
+      "last_name": "",
+      "full_name": "מריה אלכסנדרה רוסישוילי"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:40.66",
+    "points": 238,
+    "position": "16",
+    "heat": "7",
+    "lane": "4",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "303c76c2193170796bb39b65724c4481823c8a65",
+    "swimmer_id": "b4619e8c0e3581cecec962db0551c5fd5ea252de",
+    "swimmer": {
+      "first_name": "הילה מלכה",
+      "last_name": "",
+      "full_name": "הילה מלכה"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:41.18",
+    "points": 229,
+    "position": "17",
+    "heat": "7",
+    "lane": "5",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "a428f7c1bf7d6f28ad92d1d57e065dd0985548ed",
+    "swimmer_id": "98b4f5352aeb6e023bd0c3dc576b4658e088f752",
+    "swimmer": {
+      "first_name": "טלי מולר",
+      "last_name": "",
+      "full_name": "טלי מולר"
+    },
+    "gender": "בנות",
+    "birth_year": "2011",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:42.11",
+    "points": 215,
+    "position": "18",
+    "heat": "8",
+    "lane": "5",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "f3ce91f82ee5696771572b2e7a647c50ed2c7c85",
+    "swimmer_id": "42c7372b75935688454a2587583b69e25f47278f",
+    "swimmer": {
+      "first_name": "מאיה כהן",
+      "last_name": "",
+      "full_name": "מאיה כהן"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:43.41",
+    "points": 196,
+    "position": "19",
+    "heat": "5",
+    "lane": "7",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "e12b630c01e0f047342587da3724cb5a2d3d3def",
+    "swimmer_id": "d26deb9256e5130a6794b102e20973638f4eabe6",
+    "swimmer": {
+      "first_name": "עלמה דואר",
+      "last_name": "",
+      "full_name": "עלמה דואר"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:44.24",
+    "points": 185,
+    "position": "20",
+    "heat": "7",
+    "lane": "3",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "691588b26c86f8fcb98232155fbe957504cbc109",
+    "swimmer_id": "9e3930301d84102615d859489adfbdd6974ea5be",
+    "swimmer": {
+      "first_name": "אמה ברוך",
+      "last_name": "",
+      "full_name": "אמה ברוך"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:44.40",
+    "points": 183,
+    "position": "21",
+    "heat": "7",
+    "lane": "8",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "01895f6a06945206824dac687aba673842760615",
+    "swimmer_id": "b84a5db826abe8d3786bc219df4860c5a021528b",
+    "swimmer": {
+      "first_name": "אלה כהן ניסן",
+      "last_name": "",
+      "full_name": "אלה כהן ניסן"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:44.97",
+    "points": 176,
+    "position": "22",
+    "heat": "5",
+    "lane": "8",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "d2164a9878937e07efc649a2f089b6fbc4a3889c",
+    "swimmer_id": "bba15f31584a02342ddd49c643c3d9d7a7ef3c7f",
+    "swimmer": {
+      "first_name": "איימי שטיין",
+      "last_name": "",
+      "full_name": "איימי שטיין"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:45.96",
+    "points": 165,
+    "position": "23",
+    "heat": "7",
+    "lane": "2",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "6b6ff9534309ace195abe24392ed0b980adc3ae1",
+    "swimmer_id": "52c346431a3f7cf70cc6dba8711291958f0f57af",
+    "swimmer": {
+      "first_name": "אנה דולינר",
+      "last_name": "",
+      "full_name": "אנה דולינר"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:46.13",
+    "points": 163,
+    "position": "24",
+    "heat": "5",
+    "lane": "6",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "83e5c3d2418c64ca418c96a13aa791c7a9061397",
+    "swimmer_id": "31560ee8d8d3d69508c86241cab3d79eace1419d",
+    "swimmer": {
+      "first_name": "שקד שומרוני",
+      "last_name": "",
+      "full_name": "שקד שומרוני"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:46.23",
+    "points": 162,
+    "position": "25",
+    "heat": "4",
+    "lane": "3",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "5e4c3e08f8110f7ed33eedd14c1c81985438e8ce",
+    "swimmer_id": "7a25aa606f2c5954a68a043342328520f3d93249",
+    "swimmer": {
+      "first_name": "מיכל ממוט",
+      "last_name": "",
+      "full_name": "מיכל ממוט"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:46.66",
+    "points": 158,
+    "position": "26",
+    "heat": "3",
+    "lane": "6",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "c5bf7f261c23cada801b0daa34e71521faafa9c7",
+    "swimmer_id": "9ee0e22ca2dc437b92154d013fc8497308b01c5c",
+    "swimmer": {
+      "first_name": "מילה עפרון",
+      "last_name": "",
+      "full_name": "מילה עפרון"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:46.88",
+    "points": 155,
+    "position": "27",
+    "heat": "5",
+    "lane": "4",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "54a997a8df8fb01fc27e882e137160af126cd991",
+    "swimmer_id": "3a24db31bc5d1146b6b410890cc1c56e43503b6e",
+    "swimmer": {
+      "first_name": "עלמא שרה אבוקסיס",
+      "last_name": "",
+      "full_name": "עלמא שרה אבוקסיס"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:46.97",
+    "points": 154,
+    "position": "28",
+    "heat": "3",
+    "lane": "2",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "2452e80b4407406b1936e11e949ad864ca09bca8",
+    "swimmer_id": "0eeafb40eb87d3fb47bcb2277a6b3ee2e26859fd",
+    "swimmer": {
+      "first_name": "עומר מרגלית",
+      "last_name": "",
+      "full_name": "עומר מרגלית"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:47.17",
+    "points": 153,
+    "position": "29",
+    "heat": "7",
+    "lane": "7",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "01ac9822146ac240aba58a93a47774a250766916",
+    "swimmer_id": "3272aecd3a31973431367615389c827df7b7a46a",
+    "swimmer": {
+      "first_name": "נועם גפנר",
+      "last_name": "",
+      "full_name": "נועם גפנר"
+    },
+    "gender": "בנות",
+    "birth_year": "2018",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:47.50",
+    "points": 149,
+    "position": "30",
+    "heat": "2",
+    "lane": "4",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "14b370871ba2d450becd9247f4381a5b9267cbb1",
+    "swimmer_id": "2944bbf82db68eee334c75b661210d796cc9820f",
+    "swimmer": {
+      "first_name": "אווה מקקייב",
+      "last_name": "",
+      "full_name": "אווה מקקייב"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:48.60",
+    "points": 139,
+    "position": "31",
+    "heat": "7",
+    "lane": "6",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "d80376676615f89ffe4d10e7b16772873abad20b",
+    "swimmer_id": "2a3c1721affea975256e1cbac542e0a558e21b1b",
+    "swimmer": {
+      "first_name": "יעל בורשטיין",
+      "last_name": "",
+      "full_name": "יעל בורשטיין"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:49.13",
+    "points": 135,
+    "position": "32",
+    "heat": "7",
+    "lane": "1",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "ffbd39f8f50a3f74e377dc8c9ffd9e1510a7d8df",
+    "swimmer_id": "c35e28c58e6b35a10b2baf448b5ed0b03031e686",
+    "swimmer": {
+      "first_name": "יובל צמיר",
+      "last_name": "",
+      "full_name": "יובל צמיר"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:49.84",
+    "points": 129,
+    "position": "33",
+    "heat": "3",
+    "lane": "4",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "dc75c9bd245e2876bc2751df832269aa4d684823",
+    "swimmer_id": "4e94544db06d8b9c4abf70469090ec05aeeddb63",
+    "swimmer": {
+      "first_name": "אלכסנדרה גולדרין",
+      "last_name": "",
+      "full_name": "אלכסנדרה גולדרין"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:50.33",
+    "points": 125,
+    "position": "34",
+    "heat": "3",
+    "lane": "5",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "622d5f3c46e3cc2b68c6baf726f54d31c018bbf5",
+    "swimmer_id": "613ba5661f8caf48a4d90fc6e6aaec78ad178c52",
+    "swimmer": {
+      "first_name": "רותם לב",
+      "last_name": "",
+      "full_name": "רותם לב"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:50.91",
+    "points": 121,
+    "position": "35",
+    "heat": "6",
+    "lane": "3",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "777ad4306102c90d91f38ba131791259ad3c6fb1",
+    "swimmer_id": "3105014c73861140fb12d1bc1213d09a5aeea60c",
+    "swimmer": {
+      "first_name": "מאיה בר-סימן-טוב",
+      "last_name": "",
+      "full_name": "מאיה בר-סימן-טוב"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:51.50",
+    "points": 117,
+    "position": "36",
+    "heat": "6",
+    "lane": "4",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "838bee60aaa60abf23e3f3054e8edf2116825747",
+    "swimmer_id": "12b64ccca14755513de403ab5f2883cbbc93aacc",
+    "swimmer": {
+      "first_name": "זואי נויקס",
+      "last_name": "",
+      "full_name": "זואי נויקס"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:51.63",
+    "points": 116,
+    "position": "37",
+    "heat": "6",
+    "lane": "7",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "ed42baacb56e1500fcb022b398689b01bc6aaabb",
+    "swimmer_id": "cc9b4e3762a2bf3e07d2408e6c84d27ca27bf016",
+    "swimmer": {
+      "first_name": "גילי ברוד",
+      "last_name": "",
+      "full_name": "גילי ברוד"
+    },
+    "gender": "בנות",
+    "birth_year": "2018",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:52.87",
+    "points": 108,
+    "position": "38",
+    "heat": "3",
+    "lane": "8",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "95b93bb5ce3a583305bf8e695d8b3bd555c192d5",
+    "swimmer_id": "5e6ccf17e486703ac7b9fe925ed6ab60f6a4e0c2",
+    "swimmer": {
+      "first_name": "אלכסנדרה גריידי",
+      "last_name": "",
+      "full_name": "אלכסנדרה גריידי"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:52.94",
+    "points": 108,
+    "position": "39",
+    "heat": "4",
+    "lane": "2",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "27e37d194e0c990725e08026e988133b4aac265f",
+    "swimmer_id": "4a5be9ed243dde54843da07a4f769ae24b7c3183",
+    "swimmer": {
+      "first_name": "מאיה רבינוביץ",
+      "last_name": "",
+      "full_name": "מאיה רבינוביץ"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:53.78",
+    "points": 103,
+    "position": "40",
+    "heat": "6",
+    "lane": "5",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "2687ac24670f80f44dfc6d43949ee053d5b6f3af",
+    "swimmer_id": "9394fbd1d9a3ea2382d2592c4089bad7d29d7c1a",
+    "swimmer": {
+      "first_name": "אנסטסיה גרשטיין",
+      "last_name": "",
+      "full_name": "אנסטסיה גרשטיין"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:53.81",
+    "points": 103,
+    "position": "41",
+    "heat": "4",
+    "lane": "7",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "01b7d4919696aba95c744eff04740325789f10ef",
+    "swimmer_id": "23f405ade34fd0bb50827818a69d51f239fe886f",
+    "swimmer": {
+      "first_name": "אלונה פרל",
+      "last_name": "",
+      "full_name": "אלונה פרל"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:53.86",
+    "points": 102,
+    "position": "42",
+    "heat": "5",
+    "lane": "5",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "815a40b4762af0fffac2d3ed6044b46a3f22f3d0",
+    "swimmer_id": "58956c72a082f2a7767f80f09207ad7627bfaebb",
+    "swimmer": {
+      "first_name": "ירדן בנרוס",
+      "last_name": "",
+      "full_name": "ירדן בנרוס"
+    },
+    "gender": "בנות",
+    "birth_year": "2018",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:53.94",
+    "points": 102,
+    "position": "43",
+    "heat": "3",
+    "lane": "1",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "b62da22ca4bc1d3a299d718d0b76782008bc9507",
+    "swimmer_id": "e5b72674a56a2f60ff817f51145bfe82ec4e871f",
+    "swimmer": {
+      "first_name": "שלי מושקוביץ",
+      "last_name": "",
+      "full_name": "שלי מושקוביץ"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:55.30",
+    "points": 94,
+    "position": "44",
+    "heat": "5",
+    "lane": "1",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "45a02e19bfab813db72c9c08e9fbf408ba6a66aa",
+    "swimmer_id": "986c73d08e7a6458bcb1a42bdb9e04ee97817789",
+    "swimmer": {
+      "first_name": "אלי טיני",
+      "last_name": "",
+      "full_name": "אלי טיני"
+    },
+    "gender": "בנות",
+    "birth_year": "2018",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:55.59",
+    "points": 93,
+    "position": "45",
+    "heat": "2",
+    "lane": "2",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "8918183c7d57c4cc833ba3c7aabb2b17fc344fd0",
+    "swimmer_id": "fd52e052237bc2fbd4699715eb3086a0f169ea66",
+    "swimmer": {
+      "first_name": "מרים גויכמן",
+      "last_name": "",
+      "full_name": "מרים גויכמן"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:56.81",
+    "points": 87,
+    "position": "46",
+    "heat": "6",
+    "lane": "1",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "8c081e0f988c126f560d19a5b0cfb2e49e25688c",
+    "swimmer_id": "f0abc25c4a121a64b4b451e8a9989823d741bdfc",
+    "swimmer": {
+      "first_name": "אלמה שיין",
+      "last_name": "",
+      "full_name": "אלמה שיין"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:56.89",
+    "points": 87,
+    "position": "47",
+    "heat": "4",
+    "lane": "1",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "95ab9016ee4628342a3678772d1b181a85bcdb76",
+    "swimmer_id": "f0741d8f210abf285034c034e09b2bf2766f978d",
+    "swimmer": {
+      "first_name": "קירה גריצוק",
+      "last_name": "",
+      "full_name": "קירה גריצוק"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:57.34",
+    "points": 85,
+    "position": "48",
+    "heat": "4",
+    "lane": "8",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "db69f77d395a0f73b7e2ebfa55436fb2e7e42117",
+    "swimmer_id": "7a1a31b144499d3a0aa2c03f69765df8ec5bfa93",
+    "swimmer": {
+      "first_name": "אביב לקס",
+      "last_name": "",
+      "full_name": "אביב לקס"
+    },
+    "gender": "בנות",
+    "birth_year": "2018",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:57.85",
+    "points": 82,
+    "position": "49",
+    "heat": "2",
+    "lane": "3",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "1f3eda5026851cafdadcb39832125898a358f14f",
+    "swimmer_id": "3f5abf0a8d1c9b3a079d2db84372e98f645a1202",
+    "swimmer": {
+      "first_name": "רונה וינר",
+      "last_name": "",
+      "full_name": "רונה וינר"
+    },
+    "gender": "בנות",
+    "birth_year": "2018",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:58.67",
+    "points": 79,
+    "position": "50",
+    "heat": "2",
+    "lane": "5",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "b899697662caea80fbe6a1bb9a38e280297c1f4c",
+    "swimmer_id": "a5d74d97070f73bc2885b8fd5943f49e991203bf",
+    "swimmer": {
+      "first_name": "שני ממוט",
+      "last_name": "",
+      "full_name": "שני ממוט"
+    },
+    "gender": "בנות",
+    "birth_year": "2018",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:59.29",
+    "points": 77,
+    "position": "51",
+    "heat": "1",
+    "lane": "5",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "6fa17065a23055e3d8ab4e96e6148a30d4ac0634",
+    "swimmer_id": "847df6f06dd9f2b55c87e4f320d807b4050a4e5d",
+    "swimmer": {
+      "first_name": "זואי מוש",
+      "last_name": "",
+      "full_name": "זואי מוש"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:59.39",
+    "points": 76,
+    "position": "52",
+    "heat": "3",
+    "lane": "7",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "24bf931aa5361749b6de6e2a84bd86bcdda53c07",
+    "swimmer_id": "1ca6b17b906448f009bb1dbea7f529e1b020e759",
+    "swimmer": {
+      "first_name": "דריה ברצ'ינסקי",
+      "last_name": "",
+      "full_name": "דריה ברצ'ינסקי"
+    },
+    "gender": "בנות",
+    "birth_year": "2019",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "00:59.95",
+    "points": 74,
+    "position": "53",
+    "heat": "1",
+    "lane": "3",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "081c21e493e566202236b39116238d1a10c274d0",
+    "swimmer_id": "575f394a71c38fa8b7d56bc2020f3f7d23923861",
+    "swimmer": {
+      "first_name": "מריה בלגולה",
+      "last_name": "",
+      "full_name": "מריה בלגולה"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:00.72",
+    "points": 71,
+    "position": "54",
+    "heat": "6",
+    "lane": "2",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "df4d47a0d39ab48768ebac5bd28654d8a969fce6",
+    "swimmer_id": "2939bb388cb4a53114ef6b0f4695ad37ffc0f7f0",
+    "swimmer": {
+      "first_name": "מיכל הילי נעים",
+      "last_name": "",
+      "full_name": "מיכל הילי נעים"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:01.04",
+    "points": 70,
+    "position": "55",
+    "heat": "6",
+    "lane": "8",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "b7cdb79100f1d25c8c6ad21d5c1ea44c851cda94",
+    "swimmer_id": "b05d2a08eaa499d6adb1632eaeb26027dff2b579",
+    "swimmer": {
+      "first_name": "אביגיל שרמן",
+      "last_name": "",
+      "full_name": "אביגיל שרמן"
+    },
+    "gender": "בנות",
+    "birth_year": "2018",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:01.23",
+    "points": 69,
+    "position": "56",
+    "heat": "2",
+    "lane": "6",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "8b6cec9f9858529fd44e882664aaf3768ca5036d",
+    "swimmer_id": "6047576bf6e93add50b824fa0410936cdd8cf370",
+    "swimmer": {
+      "first_name": "אורי זילברברג",
+      "last_name": "",
+      "full_name": "אורי זילברברג"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:02.15",
+    "points": 66,
+    "position": "57",
+    "heat": "4",
+    "lane": "4",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "15761a7b5394608753f6c0a49c15909d9586b78e",
+    "swimmer_id": "3176f23d36fdd0b48ea6f3075555831c1747d74d",
+    "swimmer": {
+      "first_name": "אריאל לבוביץ",
+      "last_name": "",
+      "full_name": "אריאל לבוביץ"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:02.90",
+    "points": 64,
+    "position": "58",
+    "heat": "4",
+    "lane": "6",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "d5be0d4288f79148ee6e118e517a9b4426aa02ff",
+    "swimmer_id": "d3a02433113fc98cd437cd2e409ce1922fa27e4b",
+    "swimmer": {
+      "first_name": "דוריה נוה",
+      "last_name": "",
+      "full_name": "דוריה נוה"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:05.09",
+    "points": 58,
+    "position": "59",
+    "heat": "3",
+    "lane": "3",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "90f2f742e438b3d56348efe2abec2068dc3fa2c0",
+    "swimmer_id": "e8b9b7bc0fd1dee94bdad1c9f9fbfba8251862f8",
+    "swimmer": {
+      "first_name": "כרמל גרינברג",
+      "last_name": "",
+      "full_name": "כרמל גרינברג"
+    },
+    "gender": "בנות",
+    "birth_year": "2018",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:06.66",
+    "points": 54,
+    "position": "60",
+    "heat": "1",
+    "lane": "4",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "d0800af80a69365cc16551b871b57c17847358fb",
+    "swimmer_id": "9f57223e44a4f8963cd6b5d40b0ce1070afc510b",
+    "swimmer": {
+      "first_name": "גאיה רנט",
+      "last_name": "",
+      "full_name": "גאיה רנט"
+    },
+    "gender": "בנות",
+    "birth_year": "2018",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:10.96",
+    "points": 44,
+    "position": "61",
+    "heat": "2",
+    "lane": "7",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85831?isModal=True"
+  },
+  {
+    "result_id": "11b2a7686eded3cdfc5c4fd68720b371f678afa7",
+    "swimmer_id": "01c422c77e53181dfc257244ff3e6f478901029b",
+    "swimmer": {
+      "first_name": "ליאל מושקוביץ",
+      "last_name": "",
+      "full_name": "ליאל מושקוביץ"
+    },
+    "gender": "בנות",
+    "birth_year": "2011",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "02:24.30",
+    "points": 598,
+    "position": "1",
+    "heat": "5",
+    "lane": "3",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85830?isModal=True"
+  },
+  {
+    "result_id": "b0fd1548ce4a7ae305ad71928c33b9781f120ce4",
+    "swimmer_id": "e5162fe614fef0582b752bb336183ab644bfbbb8",
+    "swimmer": {
+      "first_name": "עדי מעוז",
+      "last_name": "",
+      "full_name": "עדי מעוז"
+    },
+    "gender": "בנות",
+    "birth_year": "2013",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "02:26.15",
+    "points": 576,
+    "position": "2",
+    "heat": "5",
+    "lane": "8",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85830?isModal=True"
+  },
+  {
+    "result_id": "dbb11f25e66c52dd88e0600a7355a937580befa2",
+    "swimmer_id": "87a3d92756ba4bdcb81476a3eca257ecf057eaa6",
+    "swimmer": {
+      "first_name": "נועה קמינסקי",
+      "last_name": "",
+      "full_name": "נועה קמינסקי"
+    },
+    "gender": "בנות",
+    "birth_year": "2012",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "02:29.34",
+    "points": 540,
+    "position": "3",
+    "heat": "5",
+    "lane": "4",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85830?isModal=True"
+  },
+  {
+    "result_id": "6ec17836bd86523642c052678b5dcead814255bc",
+    "swimmer_id": "4c0401b2fe328dcca680ef917b4a91c785a09ad1",
+    "swimmer": {
+      "first_name": "שירי הוכמן",
+      "last_name": "",
+      "full_name": "שירי הוכמן"
+    },
+    "gender": "בנות",
+    "birth_year": "2011",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "02:37.47",
+    "points": 460,
+    "position": "4",
+    "heat": "5",
+    "lane": "5",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85830?isModal=True"
+  },
+  {
+    "result_id": "d7e1ba4648ca9f3d04f42052cd272c1803e00708",
+    "swimmer_id": "0403ae4550b232c6ae6cd1e159b1521eb09ad4b8",
+    "swimmer": {
+      "first_name": "לינוי בקר",
+      "last_name": "",
+      "full_name": "לינוי בקר"
+    },
+    "gender": "בנות",
+    "birth_year": "2012",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "02:39.77",
+    "points": 441,
+    "position": "5",
+    "heat": "4",
+    "lane": "5",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85830?isModal=True"
+  },
+  {
+    "result_id": "00683472707e34e8c31eac0ab74a94c929af6ec6",
+    "swimmer_id": "8aba2a2deb914a3ef4dfa00aca63d9d636491fc4",
+    "swimmer": {
+      "first_name": "לילך ליטבינוב",
+      "last_name": "",
+      "full_name": "לילך ליטבינוב"
+    },
+    "gender": "בנות",
+    "birth_year": "2011",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "02:42.81",
+    "points": 416,
+    "position": "6",
+    "heat": "5",
+    "lane": "6",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85830?isModal=True"
+  },
+  {
+    "result_id": "e54fa9d43658077712af06fe1010761b9fa8e647",
+    "swimmer_id": "276c446c6ff16c93d26f0b396abb5ce515201805",
+    "swimmer": {
+      "first_name": "עדי בן חיים",
+      "last_name": "",
+      "full_name": "עדי בן חיים"
+    },
+    "gender": "בנות",
+    "birth_year": "2011",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "02:44.23",
+    "points": 406,
+    "position": "7",
+    "heat": "5",
+    "lane": "7",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85830?isModal=True"
+  },
+  {
+    "result_id": "74b99b4a2f60ffd81b4e99330dfaddc3406a8316",
+    "swimmer_id": "62dd60f00d37f8ae32ccffca6ee1816c67bbb33f",
+    "swimmer": {
+      "first_name": "נועה שברין",
+      "last_name": "",
+      "full_name": "נועה שברין"
+    },
+    "gender": "בנות",
+    "birth_year": "2010",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "02:44.87",
+    "points": 401,
+    "position": "8",
+    "heat": "5",
+    "lane": "2",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85830?isModal=True"
+  },
+  {
+    "result_id": "34f9c4ffa954d4b2f47087da3f0754957a74fb22",
+    "swimmer_id": "6512b2b789399823118a513360088ba5bccd37fb",
+    "swimmer": {
+      "first_name": "מירוסלבה מילוב",
+      "last_name": "",
+      "full_name": "מירוסלבה מילוב"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "02:44.98",
+    "points": 400,
+    "position": "9",
+    "heat": "3",
+    "lane": "3",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85830?isModal=True"
+  },
+  {
+    "result_id": "2957f99f1d77ab78e27516e977d4672d54a1ec7c",
+    "swimmer_id": "476d1ca903cdd49e6b34181964d360e050f813ef",
+    "swimmer": {
+      "first_name": "אמילי פטרוביץ",
+      "last_name": "",
+      "full_name": "אמילי פטרוביץ"
+    },
+    "gender": "בנות",
+    "birth_year": "2013",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "02:45.69",
+    "points": 395,
+    "position": "10",
+    "heat": "4",
+    "lane": "4",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85830?isModal=True"
+  },
+  {
+    "result_id": "42b9a5b07ea58ec2be12ba523610e8a2be1078f2",
+    "swimmer_id": "aee79bb0c57f8b6dfca046dd09a4b15e27a8a4ed",
+    "swimmer": {
+      "first_name": "יעל גוזוב",
+      "last_name": "",
+      "full_name": "יעל גוזוב"
+    },
+    "gender": "בנות",
+    "birth_year": "2013",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "02:48.63",
+    "points": 375,
+    "position": "11",
+    "heat": "4",
+    "lane": "3",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85830?isModal=True"
+  },
+  {
+    "result_id": "cdb704c8c38b04ef199271b56d1dd392c87cd253",
+    "swimmer_id": "73480e1769d920026e83f8932b0ebd45575f4168",
+    "swimmer": {
+      "first_name": "ניסן סהר",
+      "last_name": "",
+      "full_name": "ניסן סהר"
+    },
+    "gender": "בנות",
+    "birth_year": "2013",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "02:48.86",
+    "points": 373,
+    "position": "12",
+    "heat": "4",
+    "lane": "8",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85830?isModal=True"
+  },
+  {
+    "result_id": "0bdb511ff579fecfdaa96ef14180e50722ddf6fc",
+    "swimmer_id": "3fd6f3ac81e71acd32703d2c7d39f1e62fab85cd",
+    "swimmer": {
+      "first_name": "אוריה כפיר",
+      "last_name": "",
+      "full_name": "אוריה כפיר"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "02:48.92",
+    "points": 373,
+    "position": "13",
+    "heat": "4",
+    "lane": "6",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85830?isModal=True"
+  },
+  {
+    "result_id": "09e6e665e0c4e6d2f5075b901ffce31b31292cdc",
+    "swimmer_id": "2746943d8822dad692ed0ee0b0cd14aaccbe00ee",
+    "swimmer": {
+      "first_name": "נעמי חיט",
+      "last_name": "",
+      "full_name": "נעמי חיט"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "02:51.39",
+    "points": 357,
+    "position": "14",
+    "heat": "4",
+    "lane": "7",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85830?isModal=True"
+  },
+  {
+    "result_id": "44cb4ff1c20e0765ea3cc8091813ff02c13846b7",
+    "swimmer_id": "7d2adfd883f95e48f5e4dd7c20c7de5bcf3cc7fd",
+    "swimmer": {
+      "first_name": "יולי תורגמן",
+      "last_name": "",
+      "full_name": "יולי תורגמן"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "02:52.72",
+    "points": 349,
+    "position": "15",
+    "heat": "2",
+    "lane": "4",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85830?isModal=True"
+  },
+  {
+    "result_id": "9a90bb8028dffa482c1a2985f7a0b677b129bc73",
+    "swimmer_id": "3336f7fdc4723ce12edf95c3b7e0e49400e9cb12",
+    "swimmer": {
+      "first_name": "יעל מראני",
+      "last_name": "",
+      "full_name": "יעל מראני"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "02:52.76",
+    "points": 348,
+    "position": "16",
+    "heat": "3",
+    "lane": "5",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85830?isModal=True"
+  },
+  {
+    "result_id": "8c1411920c4877df8fbaf0bf8f8ca9bea2559055",
+    "swimmer_id": "58cae9e41e0e0e330ea519a7f702f1a3d5521274",
+    "swimmer": {
+      "first_name": "דנה ווזנסנסקי נח",
+      "last_name": "",
+      "full_name": "דנה ווזנסנסקי נח"
+    },
+    "gender": "בנות",
+    "birth_year": "2012",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "02:53.01",
+    "points": 347,
+    "position": "17",
+    "heat": "4",
+    "lane": "1",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85830?isModal=True"
+  },
+  {
+    "result_id": "56032f203c5f6483bac29209e9d46a430d3326ac",
+    "swimmer_id": "2cc18c7e4dbf0838cf97e674f1ccf9ebe679357c",
+    "swimmer": {
+      "first_name": "אור יעקובוב",
+      "last_name": "",
+      "full_name": "אור יעקובוב"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "02:54.70",
+    "points": 337,
+    "position": "18",
+    "heat": "2",
+    "lane": "5",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85830?isModal=True"
+  },
+  {
+    "result_id": "0f6fbe426b339da40f8831a4d68029b5cd31dd10",
+    "swimmer_id": "f5b806224f1c906d6e23dae13476605e6654ea36",
+    "swimmer": {
+      "first_name": "נעמה ליכטמן",
+      "last_name": "",
+      "full_name": "נעמה ליכטמן"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "02:59.50",
+    "points": 311,
+    "position": "19",
+    "heat": "3",
+    "lane": "4",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85830?isModal=True"
+  },
+  {
+    "result_id": "1cfd6519823dde428c7ea3f9dc67901101b38fd2",
+    "swimmer_id": "1d96f4f1756250f0a89ea273a269fd630a6300e5",
+    "swimmer": {
+      "first_name": "רוני שילה",
+      "last_name": "",
+      "full_name": "רוני שילה"
+    },
+    "gender": "בנות",
+    "birth_year": "2012",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "03:00.22",
+    "points": 307,
+    "position": "20",
+    "heat": "4",
+    "lane": "2",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85830?isModal=True"
+  },
+  {
+    "result_id": "31b31accc5b2332a884901911a21c80f7d28bc2b",
+    "swimmer_id": "b6ed1bbf42dbc612010b596a58187d9bb4837331",
+    "swimmer": {
+      "first_name": "לילי זגדון",
+      "last_name": "",
+      "full_name": "לילי זגדון"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "03:05.09",
+    "points": 283,
+    "position": "21",
+    "heat": "1",
+    "lane": "4",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85830?isModal=True"
+  },
+  {
+    "result_id": "4744e82cd3f3ff8645e0b27108353cf04df3ade1",
+    "swimmer_id": "a04b2b6622c675a9eff2c2ba7be2935b0689d62c",
+    "swimmer": {
+      "first_name": "נועה דביר",
+      "last_name": "",
+      "full_name": "נועה דביר"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "03:08.24",
+    "points": 269,
+    "position": "22",
+    "heat": "2",
+    "lane": "3",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85830?isModal=True"
+  },
+  {
+    "result_id": "8df8845b60fb2a366c765573aab75e07858958d8",
+    "swimmer_id": "e490e99876b758a023d2d89c9b24d2a8b6c0f80a",
+    "swimmer": {
+      "first_name": "דניאלה רודן",
+      "last_name": "",
+      "full_name": "דניאלה רודן"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "03:09.46",
+    "points": 264,
+    "position": "23",
+    "heat": "3",
+    "lane": "7",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85830?isModal=True"
+  },
+  {
+    "result_id": "bb7f0ce195c2fc4ec2d6b7ffa514f70b4afc5283",
+    "swimmer_id": "0d1e138cc33b1fde1b351071a8ffb03d3c693dca",
+    "swimmer": {
+      "first_name": "סיידי מוראדיאן",
+      "last_name": "",
+      "full_name": "סיידי מוראדיאן"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "03:09.89",
+    "points": 262,
+    "position": "24",
+    "heat": "1",
+    "lane": "5",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85830?isModal=True"
+  },
+  {
+    "result_id": "16560c75ab87421f4448ec01a002bbba7d637007",
+    "swimmer_id": "c4287c71d1d77356d68732a3f44e3e8b2e18dae7",
+    "swimmer": {
+      "first_name": "הילה ברזון",
+      "last_name": "",
+      "full_name": "הילה ברזון"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "03:14.04",
+    "points": 246,
+    "position": "25",
+    "heat": "2",
+    "lane": "2",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85830?isModal=True"
+  },
+  {
+    "result_id": "b79638b55e69c1839d40e00659e82f10f6ea15d2",
+    "swimmer_id": "b42b6b86296e91774ff165871d810c30de88829f",
+    "swimmer": {
+      "first_name": "סופיה מינייב",
+      "last_name": "",
+      "full_name": "סופיה מינייב"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "03:16.92",
+    "points": 235,
+    "position": "26",
+    "heat": "3",
+    "lane": "1",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85830?isModal=True"
+  },
+  {
+    "result_id": "8e254f3a2f6851b56fbfee07fe66c5524cc3525a",
+    "swimmer_id": "30f145c8ca61288cad696e95766219d0e9478d60",
+    "swimmer": {
+      "first_name": "עמית צוקרמן",
+      "last_name": "",
+      "full_name": "עמית צוקרמן"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "03:18.18",
+    "points": 231,
+    "position": "27",
+    "heat": "3",
+    "lane": "8",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85830?isModal=True"
+  },
+  {
+    "result_id": "a2973b8bdc442cb4e2ec438546d217007b53776f",
+    "swimmer_id": "28530c8ad22b6ad61e46d9a4379d01883a8a2b75",
+    "swimmer": {
+      "first_name": "אנה קודזין",
+      "last_name": "",
+      "full_name": "אנה קודזין"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "03:20.41",
+    "points": 223,
+    "position": "28",
+    "heat": "1",
+    "lane": "3",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85830?isModal=True"
+  },
+  {
+    "result_id": "3c9bf6cf56fbb368ced1e181806e41f4544db074",
+    "swimmer_id": "29f9d4988c298aa8a2a78d3994ef031faf37580c",
+    "swimmer": {
+      "first_name": "תמר גוטהילף",
+      "last_name": "",
+      "full_name": "תמר גוטהילף"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "03:24.17",
+    "points": 211,
+    "position": "29",
+    "heat": "2",
+    "lane": "6",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85830?isModal=True"
+  },
+  {
+    "result_id": "6d034d736c1761ddb972e2d19d750f3d7b63a894",
+    "swimmer_id": "df6bdbfdc3d975bddffb886c97852c4a5ac74de0",
+    "swimmer": {
+      "first_name": "איה לוונשטיין",
+      "last_name": "",
+      "full_name": "איה לוונשטיין"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "03:39.14",
+    "points": 170,
+    "position": "30",
+    "heat": "2",
+    "lane": "1",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85830?isModal=True"
+  },
+  {
+    "result_id": "c92e91d87db185f0cade26c68d48b77c68722840",
+    "swimmer_id": "f0ee7c72d00b88cbba01912c32a09367a789448c",
+    "swimmer": {
+      "first_name": "סארה נאשף",
+      "last_name": "",
+      "full_name": "סארה נאשף"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "03:49.13",
+    "points": 149,
+    "position": "31",
+    "heat": "2",
+    "lane": "7",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85830?isModal=True"
+  },
+  {
+    "result_id": "952048f269e4695a0e6113c1858b2b20344932e6",
+    "swimmer_id": "e5162fe614fef0582b752bb336183ab644bfbbb8",
+    "swimmer": {
+      "first_name": "עדי מעוז",
+      "last_name": "",
+      "full_name": "עדי מעוז"
+    },
+    "gender": "בנות",
+    "birth_year": "2013",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:00.72",
+    "points": 566,
+    "position": "1",
+    "heat": "11",
+    "lane": "5",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "3b1d56209b3a2aa91c36c9316adf4c7e096f86dd",
+    "swimmer_id": "01c422c77e53181dfc257244ff3e6f478901029b",
+    "swimmer": {
+      "first_name": "ליאל מושקוביץ",
+      "last_name": "",
+      "full_name": "ליאל מושקוביץ"
+    },
+    "gender": "בנות",
+    "birth_year": "2011",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:01.01",
+    "points": 558,
+    "position": "2",
+    "heat": "11",
+    "lane": "6",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "37b62c38cadb965e4c7fba0febb7203a8ae47569",
+    "swimmer_id": "87a3d92756ba4bdcb81476a3eca257ecf057eaa6",
+    "swimmer": {
+      "first_name": "נועה קמינסקי",
+      "last_name": "",
+      "full_name": "נועה קמינסקי"
+    },
+    "gender": "בנות",
+    "birth_year": "2012",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:02.76",
+    "points": 513,
+    "position": "3",
+    "heat": "11",
+    "lane": "7",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "83e5165f57ae4d52522835912d49e4c4530d8c66",
+    "swimmer_id": "416efb81b83b5cb2c12aecfac1fc61f3cf888827",
+    "swimmer": {
+      "first_name": "סופיה סביץ",
+      "last_name": "",
+      "full_name": "סופיה סביץ"
+    },
+    "gender": "בנות",
+    "birth_year": "2011",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:04.40",
+    "points": 475,
+    "position": "4",
+    "heat": "10",
+    "lane": "5",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "d3da7c7214e5cbb8a5dc4d13125e4e8bcb74a565",
+    "swimmer_id": "d2643a81801a5fae1991665acd42a0c2a1595531",
+    "swimmer": {
+      "first_name": "דניאלה פקיליס",
+      "last_name": "",
+      "full_name": "דניאלה פקיליס"
+    },
+    "gender": "בנות",
+    "birth_year": "2010",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:04.99",
+    "points": 462,
+    "position": "5",
+    "heat": "9",
+    "lane": "7",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "5340341537a9c26ea6bb4c24c5bdc50e3a7ada73",
+    "swimmer_id": "574256d7eebac3ec062cd878e4247ce7db8ac3a7",
+    "swimmer": {
+      "first_name": "אליזבט קריב",
+      "last_name": "",
+      "full_name": "אליזבט קריב"
+    },
+    "gender": "בנות",
+    "birth_year": "2012",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:05.90",
+    "points": 443,
+    "position": "6",
+    "heat": "11",
+    "lane": "8",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "060f4bd667c1c248bf0604a3333f17dfbc259b7d",
+    "swimmer_id": "65067c1304ade4ff5672af3c0f37713a1100a658",
+    "swimmer": {
+      "first_name": "קרן דרור",
+      "last_name": "",
+      "full_name": "קרן דרור"
+    },
+    "gender": "בנות",
+    "birth_year": "2012",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:06.10",
+    "points": 439,
+    "position": "7",
+    "heat": "10",
+    "lane": "4",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "03e1d5f6ea8479a6e2f557cc17f505b6cc4e88ee",
+    "swimmer_id": "8f83c4c33674b9f956ce897474fa7ccdbe0f980d",
+    "swimmer": {
+      "first_name": "יובל סהר",
+      "last_name": "",
+      "full_name": "יובל סהר"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:06.62",
+    "points": 429,
+    "position": "8",
+    "heat": "10",
+    "lane": "2",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "d303af349315e7da1e8e4bdc0124eb80b7071489",
+    "swimmer_id": "8aba2a2deb914a3ef4dfa00aca63d9d636491fc4",
+    "swimmer": {
+      "first_name": "לילך ליטבינוב",
+      "last_name": "",
+      "full_name": "לילך ליטבינוב"
+    },
+    "gender": "בנות",
+    "birth_year": "2011",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:06.69",
+    "points": 427,
+    "position": "9",
+    "heat": "11",
+    "lane": "2",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "efbf957a8f2f3351ac011e20c58e717a080e640e",
+    "swimmer_id": "eb1e5a567bad2e139126b264e42714a2978a0fd3",
+    "swimmer": {
+      "first_name": "מאיה גמליי",
+      "last_name": "",
+      "full_name": "מאיה גמליי"
+    },
+    "gender": "בנות",
+    "birth_year": "2012",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:07.99",
+    "points": 403,
+    "position": "10",
+    "heat": "10",
+    "lane": "6",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "bb5a6758492884481f2b8643332ed2ef3372ae14",
+    "swimmer_id": "aee79bb0c57f8b6dfca046dd09a4b15e27a8a4ed",
+    "swimmer": {
+      "first_name": "יעל גוזוב",
+      "last_name": "",
+      "full_name": "יעל גוזוב"
+    },
+    "gender": "בנות",
+    "birth_year": "2013",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:08.28",
+    "points": 398,
+    "position": "11",
+    "heat": "10",
+    "lane": "7",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "92026d149e9bf1679dc243386b28f1a92e0ab185",
+    "swimmer_id": "d9e2d6573858e7f9868b93cfbe85da3dc8737e6d",
+    "swimmer": {
+      "first_name": "אליאן מלמד",
+      "last_name": "",
+      "full_name": "אליאן מלמד"
+    },
+    "gender": "בנות",
+    "birth_year": "2013",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:08.59",
+    "points": 393,
+    "position": "12",
+    "heat": "10",
+    "lane": "1",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "ccf6cf77f543e950920916992dc042ab42ca629c",
+    "swimmer_id": "b500808934dcc21aa8e98229473a12f9a7b20bf4",
+    "swimmer": {
+      "first_name": "נטע פרופס",
+      "last_name": "",
+      "full_name": "נטע פרופס"
+    },
+    "gender": "בנות",
+    "birth_year": "2011",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:08.69",
+    "points": 391,
+    "position": "13",
+    "heat": "11",
+    "lane": "1",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "04e79ef1cce6f440bece7e5a185f6046eddbf710",
+    "swimmer_id": "476d1ca903cdd49e6b34181964d360e050f813ef",
+    "swimmer": {
+      "first_name": "אמילי פטרוביץ",
+      "last_name": "",
+      "full_name": "אמילי פטרוביץ"
+    },
+    "gender": "בנות",
+    "birth_year": "2013",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:09.06",
+    "points": 385,
+    "position": "14",
+    "heat": "10",
+    "lane": "8",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "b67744260beaadd0bfab9218f23df5354dc2b959",
+    "swimmer_id": "2cc18c7e4dbf0838cf97e674f1ccf9ebe679357c",
+    "swimmer": {
+      "first_name": "אור יעקובוב",
+      "last_name": "",
+      "full_name": "אור יעקובוב"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:09.23",
+    "points": 382,
+    "position": "15",
+    "heat": "5",
+    "lane": "3",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "93b276bdfe8ac0fbfd842e675f3f96461739e80f",
+    "swimmer_id": "73480e1769d920026e83f8932b0ebd45575f4168",
+    "swimmer": {
+      "first_name": "ניסן סהר",
+      "last_name": "",
+      "full_name": "ניסן סהר"
+    },
+    "gender": "בנות",
+    "birth_year": "2013",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:09.39",
+    "points": 379,
+    "position": "16",
+    "heat": "9",
+    "lane": "5",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "b6255f1749cbaa5804a9557f3fa9065b2a212e47",
+    "swimmer_id": "f7d4a1f0ab8cf6d05765430e40a4955083b78cf8",
+    "swimmer": {
+      "first_name": "אריאל מרום",
+      "last_name": "",
+      "full_name": "אריאל מרום"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:10.23",
+    "points": 366,
+    "position": "17",
+    "heat": "9",
+    "lane": "3",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "fd5c23032d935c478256b635957c5a7f3606eadb",
+    "swimmer_id": "5d584031bc7ec504645892974f398d9aedc0d728",
+    "swimmer": {
+      "first_name": "דניאל שנבל",
+      "last_name": "",
+      "full_name": "דניאל שנבל"
+    },
+    "gender": "בנות",
+    "birth_year": "2013",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:10.32",
+    "points": 364,
+    "position": "18",
+    "heat": "9",
+    "lane": "4",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "2504103f79e4e47675169959845d341f2216d17c",
+    "swimmer_id": "6512b2b789399823118a513360088ba5bccd37fb",
+    "swimmer": {
+      "first_name": "מירוסלבה מילוב",
+      "last_name": "",
+      "full_name": "מירוסלבה מילוב"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:10.59",
+    "points": 360,
+    "position": "19",
+    "heat": "9",
+    "lane": "2",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "3d69794fd42e024373d2cffdccc0159f6a2558f5",
+    "swimmer_id": "52c96d7730e2952dfb6fb9ba70b317185b9c29b7",
+    "swimmer": {
+      "first_name": "נטלי גרונאו",
+      "last_name": "",
+      "full_name": "נטלי גרונאו"
+    },
+    "gender": "בנות",
+    "birth_year": "2011",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:11.00",
+    "points": 354,
+    "position": "20",
+    "heat": "10",
+    "lane": "3",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "ae4330e8fb23245e0779eb66b390d9fdb77ed0b1",
+    "swimmer_id": "5c57c2fa99aa5e9001de9f351ed9a91a76aa6846",
+    "swimmer": {
+      "first_name": "אריאל אקופיאן",
+      "last_name": "",
+      "full_name": "אריאל אקופיאן"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:11.77",
+    "points": 343,
+    "position": "21",
+    "heat": "9",
+    "lane": "6",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "de6d589476fca5fd4fe4bc21986871632b373e5c",
+    "swimmer_id": "21ccc41ff98b276e3b8d792c7b35fde0c7b268ab",
+    "swimmer": {
+      "first_name": "אווה מינביץ",
+      "last_name": "",
+      "full_name": "אווה מינביץ"
+    },
+    "gender": "בנות",
+    "birth_year": "2013",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:12.77",
+    "points": 329,
+    "position": "22",
+    "heat": "8",
+    "lane": "3",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "39cb16e9613778b82712c9afdf0d2cfe00d927bb",
+    "swimmer_id": "9949abc6f7711fb8eff30c1831396ef473b61c66",
+    "swimmer": {
+      "first_name": "אלמה חסקלוביץ'",
+      "last_name": "",
+      "full_name": "אלמה חסקלוביץ'"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:13.33",
+    "points": 321,
+    "position": "23",
+    "heat": "9",
+    "lane": "1",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "4fbe3476735321662d3721555a5c4a9e5b422c35",
+    "swimmer_id": "4b9e6702a1f9cff5f6d9c247abe985ae2d4f788a",
+    "swimmer": {
+      "first_name": "לאורה ניר",
+      "last_name": "",
+      "full_name": "לאורה ניר"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:13.37",
+    "points": 321,
+    "position": "24",
+    "heat": "8",
+    "lane": "4",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "9ff65c3d1e11d0800ac4b8ce35a81ceee3a469dd",
+    "swimmer_id": "e490e99876b758a023d2d89c9b24d2a8b6c0f80a",
+    "swimmer": {
+      "first_name": "דניאלה רודן",
+      "last_name": "",
+      "full_name": "דניאלה רודן"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:13.69",
+    "points": 317,
+    "position": "25",
+    "heat": "8",
+    "lane": "5",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "32b29a96f85b29a481ca1d625eb87e71cba245b5",
+    "swimmer_id": "1d96f4f1756250f0a89ea273a269fd630a6300e5",
+    "swimmer": {
+      "first_name": "רוני שילה",
+      "last_name": "",
+      "full_name": "רוני שילה"
+    },
+    "gender": "בנות",
+    "birth_year": "2012",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:14.39",
+    "points": 308,
+    "position": "26",
+    "heat": "8",
+    "lane": "6",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "04d0f9ed0c436c11393eb67c8edd0c2291f500ea",
+    "swimmer_id": "0be359fdd775fa1ee206b60f12d4fb47fdef6791",
+    "swimmer": {
+      "first_name": "תאליא מנסור",
+      "last_name": "",
+      "full_name": "תאליא מנסור"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:15.75",
+    "points": 291,
+    "position": "27",
+    "heat": "8",
+    "lane": "2",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "bb96d0cb54a5f0b30688505cd87cecf2de9dd574",
+    "swimmer_id": "1e995e355e563e8a4670ba24af7b746af2865076",
+    "swimmer": {
+      "first_name": "חייפץ רוני",
+      "last_name": "",
+      "full_name": "חייפץ רוני"
+    },
+    "gender": "בנות",
+    "birth_year": "2013",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:15.97",
+    "points": 289,
+    "position": "28",
+    "heat": "7",
+    "lane": "1",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "5ccf8567437cc79fd0b40b43aad2e180748e6bbc",
+    "swimmer_id": "924e9697562b4eaedd3c2a2a96f2c321637c275e",
+    "swimmer": {
+      "first_name": "אלכסנדרה (סשה) ליבמן",
+      "last_name": "",
+      "full_name": "אלכסנדרה (סשה) ליבמן"
+    },
+    "gender": "בנות",
+    "birth_year": "2013",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:17.91",
+    "points": 268,
+    "position": "29",
+    "heat": "9",
+    "lane": "8",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "0ec7add93e3780a83ca64385e248efa54f3e85d9",
+    "swimmer_id": "b4619e8c0e3581cecec962db0551c5fd5ea252de",
+    "swimmer": {
+      "first_name": "הילה מלכה",
+      "last_name": "",
+      "full_name": "הילה מלכה"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:17.93",
+    "points": 268,
+    "position": "30",
+    "heat": "7",
+    "lane": "3",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "c146141a9fd0139655a709260b64942c1c8cd18f",
+    "swimmer_id": "d4e3c177c58db72c37174c1c6296008276bce919",
+    "swimmer": {
+      "first_name": "לירון איליהו",
+      "last_name": "",
+      "full_name": "לירון איליהו"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:18.20",
+    "points": 265,
+    "position": "31",
+    "heat": "8",
+    "lane": "8",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "0865f214ecde70930e6c87671d181f70e5ceb710",
+    "swimmer_id": "05e0cc1587ebced3039e5793d029ab7201e97f96",
+    "swimmer": {
+      "first_name": "יובל רז",
+      "last_name": "",
+      "full_name": "יובל רז"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:18.50",
+    "points": 262,
+    "position": "32",
+    "heat": "8",
+    "lane": "7",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "36f17226645c6e466762a62960daef8bc78398ff",
+    "swimmer_id": "32332acfc86dfc8949e5329b22a0f4d9d1e81289",
+    "swimmer": {
+      "first_name": "רוני בניאן",
+      "last_name": "",
+      "full_name": "רוני בניאן"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:18.58",
+    "points": 261,
+    "position": "33",
+    "heat": "6",
+    "lane": "6",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "cec2dd82097d10daa4bea3efc285bd9282ed04aa",
+    "swimmer_id": "98b4f5352aeb6e023bd0c3dc576b4658e088f752",
+    "swimmer": {
+      "first_name": "טלי מולר",
+      "last_name": "",
+      "full_name": "טלי מולר"
+    },
+    "gender": "בנות",
+    "birth_year": "2011",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:19.21",
+    "points": 255,
+    "position": "34",
+    "heat": "7",
+    "lane": "8",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "6e853580ea5bd37cb725b491891b8e55c6fb4647",
+    "swimmer_id": "3feec3d903040f87f66d169ec17a65d673f29e98",
+    "swimmer": {
+      "first_name": "מריה אלכסנדרה רוסישוילי",
+      "last_name": "",
+      "full_name": "מריה אלכסנדרה רוסישוילי"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:19.50",
+    "points": 252,
+    "position": "35",
+    "heat": "7",
+    "lane": "7",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "c5b472dbf62daf9efe28fb1b10e64738ac632029",
+    "swimmer_id": "07b1c8ee3349792bc8d4d39204c34d3105eaefb3",
+    "swimmer": {
+      "first_name": "שני כהן",
+      "last_name": "",
+      "full_name": "שני כהן"
+    },
+    "gender": "בנות",
+    "birth_year": "2010",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:19.78",
+    "points": 249,
+    "position": "36",
+    "heat": "7",
+    "lane": "4",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "3a7c00739c1f7541c59663cda93d7a383983f018",
+    "swimmer_id": "29f9d4988c298aa8a2a78d3994ef031faf37580c",
+    "swimmer": {
+      "first_name": "תמר גוטהילף",
+      "last_name": "",
+      "full_name": "תמר גוטהילף"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:21.19",
+    "points": 237,
+    "position": "37",
+    "heat": "7",
+    "lane": "5",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "8c39a02e6e6e37254a000d3fc88523e68a2610f5",
+    "swimmer_id": "30f145c8ca61288cad696e95766219d0e9478d60",
+    "swimmer": {
+      "first_name": "עמית צוקרמן",
+      "last_name": "",
+      "full_name": "עמית צוקרמן"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:21.25",
+    "points": 236,
+    "position": "38",
+    "heat": "6",
+    "lane": "2",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "4cf6c70b1784505254226aa10535ecdc4617234c",
+    "swimmer_id": "42c7372b75935688454a2587583b69e25f47278f",
+    "swimmer": {
+      "first_name": "מאיה כהן",
+      "last_name": "",
+      "full_name": "מאיה כהן"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:21.39",
+    "points": 235,
+    "position": "39",
+    "heat": "7",
+    "lane": "6",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "bf01d111398ff8ecf376e4946e595baa3b990743",
+    "swimmer_id": "67fe88715bd56469b4650c8c5fe5cbf7a5adb280",
+    "swimmer": {
+      "first_name": "רומי יצחקי",
+      "last_name": "",
+      "full_name": "רומי יצחקי"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:23.31",
+    "points": 219,
+    "position": "40",
+    "heat": "6",
+    "lane": "4",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "6b309f1dbf583ed5c612bf605d8ae930694a7d00",
+    "swimmer_id": "d26deb9256e5130a6794b102e20973638f4eabe6",
+    "swimmer": {
+      "first_name": "עלמה דואר",
+      "last_name": "",
+      "full_name": "עלמה דואר"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:24.10",
+    "points": 213,
+    "position": "41",
+    "heat": "6",
+    "lane": "3",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "51c145cc31a3714a6fe34265b977a839e0f7118e",
+    "swimmer_id": "b84a5db826abe8d3786bc219df4860c5a021528b",
+    "swimmer": {
+      "first_name": "אלה כהן ניסן",
+      "last_name": "",
+      "full_name": "אלה כהן ניסן"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:24.43",
+    "points": 210,
+    "position": "42",
+    "heat": "3",
+    "lane": "1",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "7e388609c7cd075f3a4b9a8edfbe040a8393deaf",
+    "swimmer_id": "ea399ce74a6ba4053b856bd614d053fc3b1a9182",
+    "swimmer": {
+      "first_name": "מריה אנדריצ'וק",
+      "last_name": "",
+      "full_name": "מריה אנדריצ'וק"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:25.00",
+    "points": 206,
+    "position": "43",
+    "heat": "3",
+    "lane": "4",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "e193b063d5ae5b9be86dd60e85f837b2d5ce3413",
+    "swimmer_id": "9e3930301d84102615d859489adfbdd6974ea5be",
+    "swimmer": {
+      "first_name": "אמה ברוך",
+      "last_name": "",
+      "full_name": "אמה ברוך"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:25.78",
+    "points": 201,
+    "position": "44",
+    "heat": "7",
+    "lane": "2",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "8903a468031af0a1ebbd566234244a0bc472b4bc",
+    "swimmer_id": "52c346431a3f7cf70cc6dba8711291958f0f57af",
+    "swimmer": {
+      "first_name": "אנה דולינר",
+      "last_name": "",
+      "full_name": "אנה דולינר"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:26.12",
+    "points": 198,
+    "position": "45",
+    "heat": "4",
+    "lane": "8",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "e7e1940b1001346239f0040ed0d434176c47dcb4",
+    "swimmer_id": "70cae6954d7eb0d9c1a876f041e90f2f20be77a5",
+    "swimmer": {
+      "first_name": "עמית סהר",
+      "last_name": "",
+      "full_name": "עמית סהר"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:27.21",
+    "points": 191,
+    "position": "46",
+    "heat": "6",
+    "lane": "1",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "55e70029e803a70c45b7e7bd2563b93fd6218d02",
+    "swimmer_id": "0eeafb40eb87d3fb47bcb2277a6b3ee2e26859fd",
+    "swimmer": {
+      "first_name": "עומר מרגלית",
+      "last_name": "",
+      "full_name": "עומר מרגלית"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:27.91",
+    "points": 186,
+    "position": "47",
+    "heat": "6",
+    "lane": "5",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "ae2f607ce85851dab49ec4c73081c23150f36ffb",
+    "swimmer_id": "3a24db31bc5d1146b6b410890cc1c56e43503b6e",
+    "swimmer": {
+      "first_name": "עלמא שרה אבוקסיס",
+      "last_name": "",
+      "full_name": "עלמא שרה אבוקסיס"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:29.00",
+    "points": 179,
+    "position": "48",
+    "heat": "1",
+    "lane": "6",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "356b1c0b0ab3e848b11e150e31402521b671e4f1",
+    "swimmer_id": "8bf443a0c1a6858e34499ea7598e8a91ec7df831",
+    "swimmer": {
+      "first_name": "ירין מערבי",
+      "last_name": "",
+      "full_name": "ירין מערבי"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:29.84",
+    "points": 174,
+    "position": "49",
+    "heat": "6",
+    "lane": "8",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "c8e79adcea2848b3bedf31e87c5b468747e15ff2",
+    "swimmer_id": "9ee0e22ca2dc437b92154d013fc8497308b01c5c",
+    "swimmer": {
+      "first_name": "מילה עפרון",
+      "last_name": "",
+      "full_name": "מילה עפרון"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:29.90",
+    "points": 174,
+    "position": "50",
+    "heat": "5",
+    "lane": "7",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "ee34beb46908c5893b0e05339a471ce65c6013f7",
+    "swimmer_id": "7a25aa606f2c5954a68a043342328520f3d93249",
+    "swimmer": {
+      "first_name": "מיכל ממוט",
+      "last_name": "",
+      "full_name": "מיכל ממוט"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:30.78",
+    "points": 169,
+    "position": "51",
+    "heat": "5",
+    "lane": "6",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "3c338c749fa87a8f9dd1662d8c94bd57e6549707",
+    "swimmer_id": "23f405ade34fd0bb50827818a69d51f239fe886f",
+    "swimmer": {
+      "first_name": "אלונה פרל",
+      "last_name": "",
+      "full_name": "אלונה פרל"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:31.00",
+    "points": 168,
+    "position": "52",
+    "heat": "6",
+    "lane": "7",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "20ae10ed7c6b0b6f2163407314296634dc1cd271",
+    "swimmer_id": "8c720453867a8ef8a703255c1d9be1d09c147954",
+    "swimmer": {
+      "first_name": "מיה טולסטונוג",
+      "last_name": "",
+      "full_name": "מיה טולסטונוג"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:31.80",
+    "points": 164,
+    "position": "53",
+    "heat": "3",
+    "lane": "3",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "29e3d7520fbb67e91da20d6055adda79e7d37e2e",
+    "swimmer_id": "2a3c1721affea975256e1cbac542e0a558e21b1b",
+    "swimmer": {
+      "first_name": "יעל בורשטיין",
+      "last_name": "",
+      "full_name": "יעל בורשטיין"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:32.50",
+    "points": 160,
+    "position": "54",
+    "heat": "5",
+    "lane": "4",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "731bdbb9e925ba8ce913d1f9478a8e602ab3c43c",
+    "swimmer_id": "bba15f31584a02342ddd49c643c3d9d7a7ef3c7f",
+    "swimmer": {
+      "first_name": "איימי שטיין",
+      "last_name": "",
+      "full_name": "איימי שטיין"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:33.66",
+    "points": 154,
+    "position": "55",
+    "heat": "5",
+    "lane": "2",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "3a21da9aaf87c4a7d0f39c6a58be61df07314231",
+    "swimmer_id": "3272aecd3a31973431367615389c827df7b7a46a",
+    "swimmer": {
+      "first_name": "נועם גפנר",
+      "last_name": "",
+      "full_name": "נועם גפנר"
+    },
+    "gender": "בנות",
+    "birth_year": "2018",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:34.17",
+    "points": 151,
+    "position": "56",
+    "heat": "1",
+    "lane": "1",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "3d1ac3b95cfb5d25207df0afd8c4668f0ac5c7c3",
+    "swimmer_id": "2944bbf82db68eee334c75b661210d796cc9820f",
+    "swimmer": {
+      "first_name": "אווה מקקייב",
+      "last_name": "",
+      "full_name": "אווה מקקייב"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:35.14",
+    "points": 147,
+    "position": "57",
+    "heat": "3",
+    "lane": "7",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "06de1bb73f17e46b582e82670d637e3c51e286cb",
+    "swimmer_id": "046f21b866ab1b4adb6e917d9326a0f6db728e98",
+    "swimmer": {
+      "first_name": "אליסה סטפנוב",
+      "last_name": "",
+      "full_name": "אליסה סטפנוב"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:36.17",
+    "points": 142,
+    "position": "58",
+    "heat": "3",
+    "lane": "6",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "bc30b1da386c494c7ff54f05e05369f2b03d8476",
+    "swimmer_id": "3105014c73861140fb12d1bc1213d09a5aeea60c",
+    "swimmer": {
+      "first_name": "מאיה בר-סימן-טוב",
+      "last_name": "",
+      "full_name": "מאיה בר-סימן-טוב"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:38.98",
+    "points": 130,
+    "position": "59",
+    "heat": "5",
+    "lane": "5",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "bb152c8c4fec51d357889b351449c77073177f43",
+    "swimmer_id": "4719dc14f715bc2762e4d3168bbed3217d1fcb0e",
+    "swimmer": {
+      "first_name": "רונה רפאלין",
+      "last_name": "",
+      "full_name": "רונה רפאלין"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:39.81",
+    "points": 127,
+    "position": "60",
+    "heat": "2",
+    "lane": "8",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "531d0b5869b4ea288207590d4ce40ae7521c2ea2",
+    "swimmer_id": "12b64ccca14755513de403ab5f2883cbbc93aacc",
+    "swimmer": {
+      "first_name": "זואי נויקס",
+      "last_name": "",
+      "full_name": "זואי נויקס"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:39.95",
+    "points": 127,
+    "position": "61",
+    "heat": "1",
+    "lane": "3",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "35dc89871598c877d3394634daa800cf7776e8af",
+    "swimmer_id": "613ba5661f8caf48a4d90fc6e6aaec78ad178c52",
+    "swimmer": {
+      "first_name": "רותם לב",
+      "last_name": "",
+      "full_name": "רותם לב"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:40.55",
+    "points": 124,
+    "position": "62",
+    "heat": "5",
+    "lane": "1",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "c06d23812a297407fb6f369e4bff0b50e4499e36",
+    "swimmer_id": "761741486d8ed22055398cbbe4b7bea053320d5f",
+    "swimmer": {
+      "first_name": "זואי אסתר פריד",
+      "last_name": "",
+      "full_name": "זואי אסתר פריד"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:41.99",
+    "points": 119,
+    "position": "63",
+    "heat": "2",
+    "lane": "5",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "2073233c4b774d2352f5a918f4cef1dff6ff694b",
+    "swimmer_id": "c35e28c58e6b35a10b2baf448b5ed0b03031e686",
+    "swimmer": {
+      "first_name": "יובל צמיר",
+      "last_name": "",
+      "full_name": "יובל צמיר"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:42.68",
+    "points": 117,
+    "position": "64",
+    "heat": "2",
+    "lane": "1",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "1667d85302a8c45f5ebd25e6e9ca498db1894cf3",
+    "swimmer_id": "5e6ccf17e486703ac7b9fe925ed6ab60f6a4e0c2",
+    "swimmer": {
+      "first_name": "אלכסנדרה גריידי",
+      "last_name": "",
+      "full_name": "אלכסנדרה גריידי"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:43.22",
+    "points": 115,
+    "position": "65",
+    "heat": "2",
+    "lane": "6",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "fc188de9785104e3617f606d2f2571d4fc176924",
+    "swimmer_id": "31560ee8d8d3d69508c86241cab3d79eace1419d",
+    "swimmer": {
+      "first_name": "שקד שומרוני",
+      "last_name": "",
+      "full_name": "שקד שומרוני"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:43.59",
+    "points": 114,
+    "position": "66",
+    "heat": "2",
+    "lane": "3",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "aa3bf9ce7ebb4e796cee40ca0efd70fb9a835401",
+    "swimmer_id": "4a5be9ed243dde54843da07a4f769ae24b7c3183",
+    "swimmer": {
+      "first_name": "מאיה רבינוביץ",
+      "last_name": "",
+      "full_name": "מאיה רבינוביץ"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:44.72",
+    "points": 110,
+    "position": "67",
+    "heat": "5",
+    "lane": "8",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "9678b1b6d3d41ab4f5cfe5b0d8b2cc3174c7328f",
+    "swimmer_id": "648efa4287c58c0254df5bfd9fcc9e7ac249bef2",
+    "swimmer": {
+      "first_name": "תהל שורץ",
+      "last_name": "",
+      "full_name": "תהל שורץ"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:46.48",
+    "points": 105,
+    "position": "68",
+    "heat": "3",
+    "lane": "5",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "72885cfcdff29d28e90576aaaa602aa53077c0b2",
+    "swimmer_id": "20b1690d84e807f38488d31ab4363b8c648fc81a",
+    "swimmer": {
+      "first_name": "ליב גרטנר",
+      "last_name": "",
+      "full_name": "ליב גרטנר"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:46.97",
+    "points": 103,
+    "position": "69",
+    "heat": "3",
+    "lane": "8",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "5cac0aaa1aac4df84e5b9e1e6000475c481f88ce",
+    "swimmer_id": "4e94544db06d8b9c4abf70469090ec05aeeddb63",
+    "swimmer": {
+      "first_name": "אלכסנדרה גולדרין",
+      "last_name": "",
+      "full_name": "אלכסנדרה גולדרין"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:48.44",
+    "points": 99,
+    "position": "70",
+    "heat": "1",
+    "lane": "4",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "486c447011ee783a5a57ba243ece86bca10a4f4a",
+    "swimmer_id": "2939bb388cb4a53114ef6b0f4695ad37ffc0f7f0",
+    "swimmer": {
+      "first_name": "מיכל הילי נעים",
+      "last_name": "",
+      "full_name": "מיכל הילי נעים"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:49.28",
+    "points": 97,
+    "position": "71",
+    "heat": "4",
+    "lane": "6",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "c06fbb760c1b54c1ba90b4fc2ad931566812d370",
+    "swimmer_id": "cc9b4e3762a2bf3e07d2408e6c84d27ca27bf016",
+    "swimmer": {
+      "first_name": "גילי ברוד",
+      "last_name": "",
+      "full_name": "גילי ברוד"
+    },
+    "gender": "בנות",
+    "birth_year": "2018",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:49.45",
+    "points": 96,
+    "position": "72",
+    "heat": "1",
+    "lane": "7",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "4d17c59f76f69ee7fe27e460b3f604d06866bdfc",
+    "swimmer_id": "fd52e052237bc2fbd4699715eb3086a0f169ea66",
+    "swimmer": {
+      "first_name": "מרים גויכמן",
+      "last_name": "",
+      "full_name": "מרים גויכמן"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:49.85",
+    "points": 95,
+    "position": "73",
+    "heat": "4",
+    "lane": "3",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "d5414ad892b8f69c873337deed65d53b6093b092",
+    "swimmer_id": "9394fbd1d9a3ea2382d2592c4089bad7d29d7c1a",
+    "swimmer": {
+      "first_name": "אנסטסיה גרשטיין",
+      "last_name": "",
+      "full_name": "אנסטסיה גרשטיין"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:53.31",
+    "points": 87,
+    "position": "74",
+    "heat": "2",
+    "lane": "2",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "fde43c36251f8314f6316d38c1dccafed1495e8f",
+    "swimmer_id": "f0abc25c4a121a64b4b451e8a9989823d741bdfc",
+    "swimmer": {
+      "first_name": "אלמה שיין",
+      "last_name": "",
+      "full_name": "אלמה שיין"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:53.72",
+    "points": 86,
+    "position": "75",
+    "heat": "4",
+    "lane": "4",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "c9869c70fa5a3e6d1f536a6687aabee3dc7f7cf6",
+    "swimmer_id": "f0741d8f210abf285034c034e09b2bf2766f978d",
+    "swimmer": {
+      "first_name": "קירה גריצוק",
+      "last_name": "",
+      "full_name": "קירה גריצוק"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:54.19",
+    "points": 85,
+    "position": "76",
+    "heat": "2",
+    "lane": "7",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "cd00d04966519ac8d6c8955709f49cc5f454b25d",
+    "swimmer_id": "847df6f06dd9f2b55c87e4f320d807b4050a4e5d",
+    "swimmer": {
+      "first_name": "זואי מוש",
+      "last_name": "",
+      "full_name": "זואי מוש"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:56.44",
+    "points": 80,
+    "position": "77",
+    "heat": "1",
+    "lane": "2",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "3e244cbc4930821e2f0e3346ac5dc7e102695bbc",
+    "swimmer_id": "3176f23d36fdd0b48ea6f3075555831c1747d74d",
+    "swimmer": {
+      "first_name": "אריאל לבוביץ",
+      "last_name": "",
+      "full_name": "אריאל לבוביץ"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:56.64",
+    "points": 79,
+    "position": "78",
+    "heat": "4",
+    "lane": "5",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "9462f01a084f259d7d8d779e1ee27432df47d4ee",
+    "swimmer_id": "d3a02433113fc98cd437cd2e409ce1922fa27e4b",
+    "swimmer": {
+      "first_name": "דוריה נוה",
+      "last_name": "",
+      "full_name": "דוריה נוה"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:59.73",
+    "points": 73,
+    "position": "79",
+    "heat": "1",
+    "lane": "5",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "8aea329b5c2925382a6d819e598a74d316f6d9d9",
+    "swimmer_id": "775d838097fbe4795dc0db650179ac521633bee8",
+    "swimmer": {
+      "first_name": "שירה מנדל",
+      "last_name": "",
+      "full_name": "שירה מנדל"
+    },
+    "gender": "בנות",
+    "birth_year": "2018",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "02:06.65",
+    "points": 62,
+    "position": "80",
+    "heat": "4",
+    "lane": "7",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "cebca8e8c5269578e95a334673a72dd3d88050d9",
+    "swimmer_id": "6047576bf6e93add50b824fa0410936cdd8cf370",
+    "swimmer": {
+      "first_name": "אורי זילברברג",
+      "last_name": "",
+      "full_name": "אורי זילברברג"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "02:15.19",
+    "points": 51,
+    "position": "81",
+    "heat": "2",
+    "lane": "4",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "790d2419255007e2f41e7660cbfabe8a1b9ef69c",
+    "swimmer_id": "575f394a71c38fa8b7d56bc2020f3f7d23923861",
+    "swimmer": {
+      "first_name": "מריה בלגולה",
+      "last_name": "",
+      "full_name": "מריה בלגולה"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "100 חופשי",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "02:16.66",
+    "points": 49,
+    "position": "82",
+    "heat": "4",
+    "lane": "2",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85828?isModal=True"
+  },
+  {
+    "result_id": "2a6b568c13208a37a3d4af26e5cdf49dfc31f97d",
+    "swimmer_id": "cb4175dcea5967797693d3b6090df07c86836970",
+    "swimmer": {
+      "first_name": "קרן רומם",
+      "last_name": "",
+      "full_name": "קרן רומם"
+    },
+    "gender": "בנות",
+    "birth_year": "2011",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "200 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "02:27.09",
+    "points": 516,
+    "position": "1",
+    "heat": "3",
+    "lane": "4",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85829?isModal=True"
+  },
+  {
+    "result_id": "326d8c9df935ee1ee4fe09f41b0ee03f3fd8dfca",
+    "swimmer_id": "72530f16498c88674affe7df66a76108e0ccede7",
+    "swimmer": {
+      "first_name": "שירה ארבל",
+      "last_name": "",
+      "full_name": "שירה ארבל"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "200 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "02:35.50",
+    "points": 437,
+    "position": "2",
+    "heat": "2",
+    "lane": "4",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85829?isModal=True"
+  },
+  {
+    "result_id": "9e0a390acf176407f3adcb23f7631987d658311c",
+    "swimmer_id": "4b9e6702a1f9cff5f6d9c247abe985ae2d4f788a",
+    "swimmer": {
+      "first_name": "לאורה ניר",
+      "last_name": "",
+      "full_name": "לאורה ניר"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "200 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "02:51.51",
+    "points": 326,
+    "position": "3",
+    "heat": "3",
+    "lane": "5",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85829?isModal=True"
+  },
+  {
+    "result_id": "77cfe03a82a9d96652e3950223433951b8525f12",
+    "swimmer_id": "9949abc6f7711fb8eff30c1831396ef473b61c66",
+    "swimmer": {
+      "first_name": "אלמה חסקלוביץ'",
+      "last_name": "",
+      "full_name": "אלמה חסקלוביץ'"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "200 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "02:53.00",
+    "points": 317,
+    "position": "4",
+    "heat": "3",
+    "lane": "6",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85829?isModal=True"
+  },
+  {
+    "result_id": "839cc193d5d4fb1169280922f79018999fca6748",
+    "swimmer_id": "bb5f82510b64b1e63f406fe47b92b321848c0a85",
+    "swimmer": {
+      "first_name": "ליה יעקוביאן",
+      "last_name": "",
+      "full_name": "ליה יעקוביאן"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "200 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "02:54.32",
+    "points": 310,
+    "position": "5",
+    "heat": "3",
+    "lane": "3",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85829?isModal=True"
+  },
+  {
+    "result_id": "ccebccde478593db6d04faa38fe41fcd1afb2113",
+    "swimmer_id": "32332acfc86dfc8949e5329b22a0f4d9d1e81289",
+    "swimmer": {
+      "first_name": "רוני בניאן",
+      "last_name": "",
+      "full_name": "רוני בניאן"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "200 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "03:03.57",
+    "points": 265,
+    "position": "6",
+    "heat": "1",
+    "lane": "4",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85829?isModal=True"
+  },
+  {
+    "result_id": "be0d6ab89bc8ab09ce0e1482ac583527db625048",
+    "swimmer_id": "1cf410831ef2af765cc400f9f860364a30d7698e",
+    "swimmer": {
+      "first_name": "אמי טל",
+      "last_name": "",
+      "full_name": "אמי טל"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "200 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "03:04.79",
+    "points": 260,
+    "position": "7",
+    "heat": "3",
+    "lane": "7",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85829?isModal=True"
+  },
+  {
+    "result_id": "5d840ce1734109f9187572aadfbfec6ae330ce52",
+    "swimmer_id": "67fe88715bd56469b4650c8c5fe5cbf7a5adb280",
+    "swimmer": {
+      "first_name": "רומי יצחקי",
+      "last_name": "",
+      "full_name": "רומי יצחקי"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "200 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "03:11.00",
+    "points": 236,
+    "position": "8",
+    "heat": "3",
+    "lane": "2",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85829?isModal=True"
+  },
+  {
+    "result_id": "0e757e9911e01568e74f23fd435978689e57f58b",
+    "swimmer_id": "d4e3c177c58db72c37174c1c6296008276bce919",
+    "swimmer": {
+      "first_name": "לירון איליהו",
+      "last_name": "",
+      "full_name": "לירון איליהו"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "200 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "03:19.83",
+    "points": 206,
+    "position": "9",
+    "heat": "2",
+    "lane": "6",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85829?isModal=True"
+  },
+  {
+    "result_id": "d93d09ab95bf7f46734eb2522b325ddc1d0a16ff",
+    "swimmer_id": "8c720453867a8ef8a703255c1d9be1d09c147954",
+    "swimmer": {
+      "first_name": "מיה טולסטונוג",
+      "last_name": "",
+      "full_name": "מיה טולסטונוג"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "200 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "03:20.37",
+    "points": 204,
+    "position": "10",
+    "heat": "2",
+    "lane": "7",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85829?isModal=True"
+  },
+  {
+    "result_id": "25a069755ef30e8e16f4bcb4667d7e194a9dafe0",
+    "swimmer_id": "8bf443a0c1a6858e34499ea7598e8a91ec7df831",
+    "swimmer": {
+      "first_name": "ירין מערבי",
+      "last_name": "",
+      "full_name": "ירין מערבי"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "200 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "03:22.96",
+    "points": 196,
+    "position": "11",
+    "heat": "1",
+    "lane": "3",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85829?isModal=True"
+  },
+  {
+    "result_id": "74af59f1d3d5eb5d4cac0a4e249340bea7799ef8",
+    "swimmer_id": "df6bdbfdc3d975bddffb886c97852c4a5ac74de0",
+    "swimmer": {
+      "first_name": "איה לוונשטיין",
+      "last_name": "",
+      "full_name": "איה לוונשטיין"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "200 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "03:26.98",
+    "points": 185,
+    "position": "12",
+    "heat": "3",
+    "lane": "1",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85829?isModal=True"
+  },
+  {
+    "result_id": "f07fe34397f7114eb548bc7a9c7f5d75c158f015",
+    "swimmer_id": "ed3f5613c7539ad93e04d0ca9e1a8b8a7f4c93f4",
+    "swimmer": {
+      "first_name": "מרגריטה מינייב",
+      "last_name": "",
+      "full_name": "מרגריטה מינייב"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "200 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "03:29.41",
+    "points": 179,
+    "position": "13",
+    "heat": "2",
+    "lane": "3",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85829?isModal=True"
+  },
+  {
+    "result_id": "5fbf9df17ba0467d861722b4c98e172292c8336f",
+    "swimmer_id": "ea399ce74a6ba4053b856bd614d053fc3b1a9182",
+    "swimmer": {
+      "first_name": "מריה אנדריצ'וק",
+      "last_name": "",
+      "full_name": "מריה אנדריצ'וק"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "200 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "03:52.77",
+    "points": 130,
+    "position": "14",
+    "heat": "2",
+    "lane": "5",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85829?isModal=True"
+  },
+  {
+    "result_id": "9cd7fb4a999250d6335c06ce899e2c3450487bed",
+    "swimmer_id": "f0a11cc95cd457c359fe94f57a04d7aebd1c0a69",
+    "swimmer": {
+      "first_name": "ליבי סספורטס",
+      "last_name": "",
+      "full_name": "ליבי סספורטס"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "200 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "03:55.88",
+    "points": 125,
+    "position": "15",
+    "heat": "2",
+    "lane": "1",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85829?isModal=True"
+  },
+  {
+    "result_id": "d45917b586c61affd1a55322b61040d015fae44a",
+    "swimmer_id": "046f21b866ab1b4adb6e917d9326a0f6db728e98",
+    "swimmer": {
+      "first_name": "אליסה סטפנוב",
+      "last_name": "",
+      "full_name": "אליסה סטפנוב"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "200 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "04:03.16",
+    "points": 114,
+    "position": "16",
+    "heat": "2",
+    "lane": "8",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85829?isModal=True"
+  },
+  {
+    "result_id": "c2a1c11767d3a3748cdca427cbdf747ca9ff55a4",
+    "swimmer_id": "4719dc14f715bc2762e4d3168bbed3217d1fcb0e",
+    "swimmer": {
+      "first_name": "רונה רפאלין",
+      "last_name": "",
+      "full_name": "רונה רפאלין"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "200 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "04:04.00",
+    "points": 113,
+    "position": "17",
+    "heat": "1",
+    "lane": "6",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85829?isModal=True"
+  },
+  {
+    "result_id": "c79a5751f1798a10556f4d862d00f511ef7b177e",
+    "swimmer_id": "20b1690d84e807f38488d31ab4363b8c648fc81a",
+    "swimmer": {
+      "first_name": "ליב גרטנר",
+      "last_name": "",
+      "full_name": "ליב גרטנר"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "200 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "04:13.94",
+    "points": 100,
+    "position": "18",
+    "heat": "1",
+    "lane": "5",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85829?isModal=True"
+  },
+  {
+    "result_id": "e54c1a68c1667f2ea2bb590bd8a9fcc8dd995956",
+    "swimmer_id": "648efa4287c58c0254df5bfd9fcc9e7ac249bef2",
+    "swimmer": {
+      "first_name": "תהל שורץ",
+      "last_name": "",
+      "full_name": "תהל שורץ"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "200 גב",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "04:15.31",
+    "points": 98,
+    "position": "19",
+    "heat": "2",
+    "lane": "2",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85829?isModal=True"
+  },
+  {
+    "result_id": "0dd44098a360d5acdb75c0ae57954091c0fb3f40",
+    "swimmer_id": "34696f4c0b929392893682e1a7c20c5cd3671319",
+    "swimmer": {
+      "first_name": "ורוניקה ווליקוב",
+      "last_name": "",
+      "full_name": "ורוניקה ווליקוב"
+    },
+    "gender": "בנות",
+    "birth_year": "2006",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 פרפר",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:05.27",
+    "points": 526,
+    "position": "1",
+    "heat": "2",
+    "lane": "5",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85836?isModal=True"
+  },
+  {
+    "result_id": "7cf4504039cb0c3252dcd9befdf4043643c3d8cd",
+    "swimmer_id": "0403ae4550b232c6ae6cd1e159b1521eb09ad4b8",
+    "swimmer": {
+      "first_name": "לינוי בקר",
+      "last_name": "",
+      "full_name": "לינוי בקר"
+    },
+    "gender": "בנות",
+    "birth_year": "2012",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 פרפר",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:08.44",
+    "points": 456,
+    "position": "2",
+    "heat": "4",
+    "lane": "4",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85836?isModal=True"
+  },
+  {
+    "result_id": "39044e16308683672824d43d90cd2a5a1a8c9b10",
+    "swimmer_id": "b500808934dcc21aa8e98229473a12f9a7b20bf4",
+    "swimmer": {
+      "first_name": "נטע פרופס",
+      "last_name": "",
+      "full_name": "נטע פרופס"
+    },
+    "gender": "בנות",
+    "birth_year": "2011",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 פרפר",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:11.42",
+    "points": 401,
+    "position": "3",
+    "heat": "4",
+    "lane": "3",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85836?isModal=True"
+  },
+  {
+    "result_id": "fd6790826ff78cc6a540add6afd4dbbab9a05e5d",
+    "swimmer_id": "72530f16498c88674affe7df66a76108e0ccede7",
+    "swimmer": {
+      "first_name": "שירה ארבל",
+      "last_name": "",
+      "full_name": "שירה ארבל"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 פרפר",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:12.95",
+    "points": 377,
+    "position": "4",
+    "heat": "4",
+    "lane": "6",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85836?isModal=True"
+  },
+  {
+    "result_id": "6b40e34cb8ba6d9fbd3c08fee5e44b3777b08095",
+    "swimmer_id": "62dd60f00d37f8ae32ccffca6ee1816c67bbb33f",
+    "swimmer": {
+      "first_name": "נועה שברין",
+      "last_name": "",
+      "full_name": "נועה שברין"
+    },
+    "gender": "בנות",
+    "birth_year": "2010",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "100 פרפר",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:13.01",
+    "points": 376,
+    "position": "5",
+    "heat": "4",
+    "lane": "5",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85836?isModal=True"
+  },
+  {
+    "result_id": "cf8c818a1f521a657c681d6b85e5e97fddd07f92",
+    "swimmer_id": "2746943d8822dad692ed0ee0b0cd14aaccbe00ee",
+    "swimmer": {
+      "first_name": "נעמי חיט",
+      "last_name": "",
+      "full_name": "נעמי חיט"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 פרפר",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:15.83",
+    "points": 335,
+    "position": "6",
+    "heat": "3",
+    "lane": "7",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85836?isModal=True"
+  },
+  {
+    "result_id": "b95b1b6fd86a3e1cd09bffb57584c3258aa13c19",
+    "swimmer_id": "3336f7fdc4723ce12edf95c3b7e0e49400e9cb12",
+    "swimmer": {
+      "first_name": "יעל מראני",
+      "last_name": "",
+      "full_name": "יעל מראני"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 פרפר",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:16.24",
+    "points": 330,
+    "position": "7",
+    "heat": "4",
+    "lane": "1",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85836?isModal=True"
+  },
+  {
+    "result_id": "6e77135d0391ffad2ac81e2585d8f1440118bf92",
+    "swimmer_id": "f5b806224f1c906d6e23dae13476605e6654ea36",
+    "swimmer": {
+      "first_name": "נעמה ליכטמן",
+      "last_name": "",
+      "full_name": "נעמה ליכטמן"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 פרפר",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:18.53",
+    "points": 302,
+    "position": "8",
+    "heat": "4",
+    "lane": "2",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85836?isModal=True"
+  },
+  {
+    "result_id": "39eb04313897692c2ee268cc1266397cb1febc86",
+    "swimmer_id": "276c446c6ff16c93d26f0b396abb5ce515201805",
+    "swimmer": {
+      "first_name": "עדי בן חיים",
+      "last_name": "",
+      "full_name": "עדי בן חיים"
+    },
+    "gender": "בנות",
+    "birth_year": "2011",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "100 פרפר",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:19.46",
+    "points": 291,
+    "position": "9",
+    "heat": "4",
+    "lane": "7",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85836?isModal=True"
+  },
+  {
+    "result_id": "586db792574395a34c18a61372c89d29482dd13d",
+    "swimmer_id": "3fd6f3ac81e71acd32703d2c7d39f1e62fab85cd",
+    "swimmer": {
+      "first_name": "אוריה כפיר",
+      "last_name": "",
+      "full_name": "אוריה כפיר"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 פרפר",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:21.53",
+    "points": 270,
+    "position": "10",
+    "heat": "4",
+    "lane": "8",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85836?isModal=True"
+  },
+  {
+    "result_id": "ee24f00317bda71f6f0fc28fde3c80609a424187",
+    "swimmer_id": "b154ed1cb465578542fd49f854bb0df79d1b72d3",
+    "swimmer": {
+      "first_name": "אור אשר",
+      "last_name": "",
+      "full_name": "אור אשר"
+    },
+    "gender": "בנות",
+    "birth_year": "2013",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 פרפר",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:22.60",
+    "points": 259,
+    "position": "11",
+    "heat": "3",
+    "lane": "4",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85836?isModal=True"
+  },
+  {
+    "result_id": "5066c660d39bbe8fcca3e568b52b835c0e1731c1",
+    "swimmer_id": "1cf410831ef2af765cc400f9f860364a30d7698e",
+    "swimmer": {
+      "first_name": "אמי טל",
+      "last_name": "",
+      "full_name": "אמי טל"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 פרפר",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:26.48",
+    "points": 226,
+    "position": "12",
+    "heat": "3",
+    "lane": "3",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85836?isModal=True"
+  },
+  {
+    "result_id": "3f9a06eacaa7217b4cfd77b28df480c4bab5234a",
+    "swimmer_id": "5d584031bc7ec504645892974f398d9aedc0d728",
+    "swimmer": {
+      "first_name": "דניאל שנבל",
+      "last_name": "",
+      "full_name": "דניאל שנבל"
+    },
+    "gender": "בנות",
+    "birth_year": "2013",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 פרפר",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:27.57",
+    "points": 218,
+    "position": "13",
+    "heat": "2",
+    "lane": "6",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85836?isModal=True"
+  },
+  {
+    "result_id": "7033791af2a48ace5f679711d681759b20535db5",
+    "swimmer_id": "58cae9e41e0e0e330ea519a7f702f1a3d5521274",
+    "swimmer": {
+      "first_name": "דנה ווזנסנסקי נח",
+      "last_name": "",
+      "full_name": "דנה ווזנסנסקי נח"
+    },
+    "gender": "בנות",
+    "birth_year": "2012",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "100 פרפר",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:27.73",
+    "points": 216,
+    "position": "14",
+    "heat": "2",
+    "lane": "3",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85836?isModal=True"
+  },
+  {
+    "result_id": "92e715947e5540903491b88a1afc9ce071ebfaea",
+    "swimmer_id": "bb5f82510b64b1e63f406fe47b92b321848c0a85",
+    "swimmer": {
+      "first_name": "ליה יעקוביאן",
+      "last_name": "",
+      "full_name": "ליה יעקוביאן"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 פרפר",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:28.35",
+    "points": 212,
+    "position": "15",
+    "heat": "3",
+    "lane": "8",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85836?isModal=True"
+  },
+  {
+    "result_id": "897b46dbf6b4e5eba2d1aaf0839243a31dd4c9fd",
+    "swimmer_id": "b6ed1bbf42dbc612010b596a58187d9bb4837331",
+    "swimmer": {
+      "first_name": "לילי זגדון",
+      "last_name": "",
+      "full_name": "לילי זגדון"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 פרפר",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:28.85",
+    "points": 208,
+    "position": "16",
+    "heat": "3",
+    "lane": "2",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85836?isModal=True"
+  },
+  {
+    "result_id": "ca05bee3940476f805d75e9681b3aba779f7590b",
+    "swimmer_id": "7d2adfd883f95e48f5e4dd7c20c7de5bcf3cc7fd",
+    "swimmer": {
+      "first_name": "יולי תורגמן",
+      "last_name": "",
+      "full_name": "יולי תורגמן"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 פרפר",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:32.27",
+    "points": 186,
+    "position": "17",
+    "heat": "3",
+    "lane": "6",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85836?isModal=True"
+  },
+  {
+    "result_id": "3e964b813bc472b939c745461445dd8974db4e71",
+    "swimmer_id": "0d1e138cc33b1fde1b351071a8ffb03d3c693dca",
+    "swimmer": {
+      "first_name": "סיידי מוראדיאן",
+      "last_name": "",
+      "full_name": "סיידי מוראדיאן"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 פרפר",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:33.72",
+    "points": 177,
+    "position": "18",
+    "heat": "1",
+    "lane": "4",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85836?isModal=True"
+  },
+  {
+    "result_id": "415ec245599ea0c5b9274718356b3c61513b5d1e",
+    "swimmer_id": "c4287c71d1d77356d68732a3f44e3e8b2e18dae7",
+    "swimmer": {
+      "first_name": "הילה ברזון",
+      "last_name": "",
+      "full_name": "הילה ברזון"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "100 פרפר",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:33.93",
+    "points": 176,
+    "position": "19",
+    "heat": "3",
+    "lane": "1",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85836?isModal=True"
+  },
+  {
+    "result_id": "af1330511205886cf0b23cdd22f8e98f826cebb1",
+    "swimmer_id": "b42b6b86296e91774ff165871d810c30de88829f",
+    "swimmer": {
+      "first_name": "סופיה מינייב",
+      "last_name": "",
+      "full_name": "סופיה מינייב"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "100 פרפר",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:35.68",
+    "points": 167,
+    "position": "20",
+    "heat": "2",
+    "lane": "4",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85836?isModal=True"
+  },
+  {
+    "result_id": "624bfa83652c43720192f5b0717aa9f82be8bae9",
+    "swimmer_id": "a04b2b6622c675a9eff2c2ba7be2935b0689d62c",
+    "swimmer": {
+      "first_name": "נועה דביר",
+      "last_name": "",
+      "full_name": "נועה דביר"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 פרפר",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:36.14",
+    "points": 164,
+    "position": "21",
+    "heat": "2",
+    "lane": "7",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85836?isModal=True"
+  },
+  {
+    "result_id": "3107f3d1d897fd56223790680f9fcb1f5046c982",
+    "swimmer_id": "0be359fdd775fa1ee206b60f12d4fb47fdef6791",
+    "swimmer": {
+      "first_name": "תאליא מנסור",
+      "last_name": "",
+      "full_name": "תאליא מנסור"
+    },
+    "gender": "בנות",
+    "birth_year": "2015",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "100 פרפר",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:40.24",
+    "points": 145,
+    "position": "22",
+    "heat": "2",
+    "lane": "1",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85836?isModal=True"
+  },
+  {
+    "result_id": "de7d829e6c6c44b67db77fdadbfe319fb858e682",
+    "swimmer_id": "28530c8ad22b6ad61e46d9a4379d01883a8a2b75",
+    "swimmer": {
+      "first_name": "אנה קודזין",
+      "last_name": "",
+      "full_name": "אנה קודזין"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 פרפר",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:43.24",
+    "points": 133,
+    "position": "23",
+    "heat": "1",
+    "lane": "3",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85836?isModal=True"
+  },
+  {
+    "result_id": "2a852485c7a889965d2ce3f110a57f58e82af1dc",
+    "swimmer_id": "70cae6954d7eb0d9c1a876f041e90f2f20be77a5",
+    "swimmer": {
+      "first_name": "עמית סהר",
+      "last_name": "",
+      "full_name": "עמית סהר"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "מכבי ראשון לציון SEALS"
+    },
+    "discipline": "100 פרפר",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:53.04",
+    "points": 101,
+    "position": "24",
+    "heat": "1",
+    "lane": "6",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85836?isModal=True"
+  },
+  {
+    "result_id": "811f97b8d0f61ec2bf239797fe21a771fdff96a0",
+    "swimmer_id": "ed3f5613c7539ad93e04d0ca9e1a8b8a7f4c93f4",
+    "swimmer": {
+      "first_name": "מרגריטה מינייב",
+      "last_name": "",
+      "full_name": "מרגריטה מינייב"
+    },
+    "gender": "בנות",
+    "birth_year": "2014",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "100 פרפר",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "01:58.66",
+    "points": 87,
+    "position": "25",
+    "heat": "2",
+    "lane": "2",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85836?isModal=True"
+  },
+  {
+    "result_id": "3f4534c1c6f4b47e7a2189782475d8335e4c6e22",
+    "swimmer_id": "f0a11cc95cd457c359fe94f57a04d7aebd1c0a69",
+    "swimmer": {
+      "first_name": "ליבי סספורטס",
+      "last_name": "",
+      "full_name": "ליבי סספורטס"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "100 פרפר",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "02:07.22",
+    "points": 71,
+    "position": "26",
+    "heat": "1",
+    "lane": "5",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85836?isModal=True"
+  },
+  {
+    "result_id": "e5d39cf53b7477da26899700423f4e5319e4a593",
+    "swimmer_id": "f0ee7c72d00b88cbba01912c32a09367a789448c",
+    "swimmer": {
+      "first_name": "סארה נאשף",
+      "last_name": "",
+      "full_name": "סארה נאשף"
+    },
+    "gender": "בנות",
+    "birth_year": "2016",
+    "club": {
+      "name_he": "הפועל אולימפ נתניה"
+    },
+    "discipline": "100 פרפר",
+    "category": "בנות 8-21",
+    "pool_length": "25",
+    "time": "02:19.38",
+    "points": 54,
+    "position": "27",
+    "heat": "2",
+    "lane": "8",
+    "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+    "competition_date": "2026-12-04",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85836?isModal=True"
   }
 ]

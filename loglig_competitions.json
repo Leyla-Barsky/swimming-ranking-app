@@ -970,5 +970,14 @@
     "associationUrl": "https://isr.org.il/comp.asp?compID=16935",
     "logligUrl": "https://loglig.com:2053/LeagueTable/AthleticsDisciplines/16136",
     "regulationUrl": null
+  },
+  {
+    "id": 16936,
+    "title": "מאסטר פאסטר - 01/01/2027",
+    "url": "https://isr.org.il/comp.asp?compID=16936",
+    "source": "Loglig_Iframe",
+    "associationUrl": "https://isr.org.il/comp.asp?compID=16936",
+    "logligUrl": "https://loglig.com:2053/LeagueTable/AthleticsDisciplines/16349",
+    "regulationUrl": null
   }
 ]
