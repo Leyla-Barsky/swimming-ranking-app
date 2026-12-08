@@ -527876,5 +527876,83 @@
     "competition_date": "2026-12-04",
     "source": "Loglig",
     "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85836?isModal=True"
+  },
+  {
+    "result_id": "5ee94efe3a089f5680c892bf6a8145a923374a0a",
+    "swimmer_id": "f0b043e247c76380528f895857449d2940611287",
+    "swimmer": {
+      "first_name": "יעל וינוגרבסקי",
+      "last_name": "",
+      "full_name": "יעל וינוגרבסקי"
+    },
+    "gender": "בנות",
+    "birth_year": "2011",
+    "club": {
+      "name_he": "מכבי וייסגל רחובות"
+    },
+    "discipline": "50 חזה",
+    "category": "נשים 14-99",
+    "pool_length": "25",
+    "time": "00:41.56",
+    "points": 318,
+    "position": "9",
+    "heat": "1",
+    "lane": "2",
+    "competition": "ליגה אזורית וייסגל - 09/10/2026",
+    "competition_date": "2026-10-09",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/84535?isModal=True"
+  },
+  {
+    "result_id": "a3422f790eb15b8dcb47411a72262e7fdb77754c",
+    "swimmer_id": "86d0bb2ddabb80a6d1040235ccaab68da68cfb96",
+    "swimmer": {
+      "first_name": "רוני קחן",
+      "last_name": "",
+      "full_name": "רוני קחן"
+    },
+    "gender": "בנות",
+    "birth_year": "2013",
+    "club": {
+      "name_he": "מכבי וייסגל רחובות"
+    },
+    "discipline": "50 חזה",
+    "category": "נשים 14-99",
+    "pool_length": "25",
+    "time": "00:53.49",
+    "points": 149,
+    "position": "10",
+    "heat": "1",
+    "lane": "6",
+    "competition": "ליגה אזורית וייסגל - 09/10/2026",
+    "competition_date": "2026-10-09",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/84535?isModal=True"
+  },
+  {
+    "result_id": "43c20cf6356174e1f66abbcaf63404c387f4966e",
+    "swimmer_id": "bca4e3d6900eae3ee9696ccb696d7e52df8f66e2",
+    "swimmer": {
+      "first_name": "ירדן גוטלר",
+      "last_name": "",
+      "full_name": "ירדן גוטלר"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "מכבי וייסגל רחובות"
+    },
+    "discipline": "50 חופשי",
+    "category": "בנות 8-15",
+    "pool_length": "25",
+    "time": "00:52.34",
+    "points": 82,
+    "position": "37",
+    "heat": "8",
+    "lane": "1",
+    "competition": "ליגה אזורית וייסגל 30/10",
+    "competition_date": "2026-10-30",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85565?isModal=True"
   }
 ]
