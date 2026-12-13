@@ -527954,5 +527954,109 @@
     "competition_date": "2026-10-30",
     "source": "Loglig",
     "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85565?isModal=True"
+  },
+  {
+    "result_id": "7caa03fc4b67f48652695611ada643fe5b31862b",
+    "swimmer_id": "e6ebbf95cab803e4a91d06f45fb7adff84403c4b",
+    "swimmer": {
+      "first_name": "אריאל אטינגר",
+      "last_name": "",
+      "full_name": "אריאל אטינגר"
+    },
+    "gender": "בנות",
+    "birth_year": "2012",
+    "club": {
+      "name_he": "הפועל פתח תקווה"
+    },
+    "discipline": "50 חופשי",
+    "category": "נשים 14-99",
+    "pool_length": "25",
+    "time": "00:31.39",
+    "points": 384,
+    "position": "23",
+    "heat": "1",
+    "lane": "2",
+    "competition": "ליגה נוער ובוגרים 1 פ\"ת - 16/10/2026",
+    "competition_date": "2026-10-16",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85398?isModal=True"
+  },
+  {
+    "result_id": "17bac3265cff7c96baa15fa9ef96bc9f1c6a4df5",
+    "swimmer_id": "af9b81d2bbb78bff12ae089d19df80a52d12e669",
+    "swimmer": {
+      "first_name": "אור צוזוי",
+      "last_name": "",
+      "full_name": "אור צוזוי"
+    },
+    "gender": "בנים",
+    "birth_year": "2008",
+    "club": {
+      "name_he": "הפועל פתח תקווה"
+    },
+    "discipline": "50 חופשי",
+    "category": "גברים 14-99",
+    "pool_length": "25",
+    "time": "00:24.99",
+    "points": 504,
+    "position": "7",
+    "heat": "9",
+    "lane": "2",
+    "competition": "ליגה נוער ובוגרים 1 פ\"ת - 16/10/2026",
+    "competition_date": "2026-10-16",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85402?isModal=True"
+  },
+  {
+    "result_id": "7d87450fb2ffd8e2912bade7f03f8599e0089e94",
+    "swimmer_id": "94b08b521974b0674bd9d87b12ea2a2626eba71e",
+    "swimmer": {
+      "first_name": "לוטן שקד",
+      "last_name": "",
+      "full_name": "לוטן שקד"
+    },
+    "gender": "בנים",
+    "birth_year": "2011",
+    "club": {
+      "name_he": "הפועל פתח תקווה"
+    },
+    "discipline": "100 מעורב אישי",
+    "category": "גברים 15-99",
+    "pool_length": "25",
+    "time": "01:07.08",
+    "points": 396,
+    "position": "25",
+    "heat": "8",
+    "lane": "2",
+    "competition": "ליגה נוער ובוגרים 1 פ\"ת - 16/10/2026",
+    "competition_date": "2026-10-16",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85400?isModal=True"
+  },
+  {
+    "result_id": "f2793d762f8ac33c66334648e789d362e1cdb0fb",
+    "swimmer_id": "5a5522d8b5753deff937df568aed6a89355d9bb8",
+    "swimmer": {
+      "first_name": "עמנואל רוטרו",
+      "last_name": "",
+      "full_name": "עמנואל רוטרו"
+    },
+    "gender": "בנים",
+    "birth_year": "2011",
+    "club": {
+      "name_he": "הפועל פתח תקווה"
+    },
+    "discipline": "100 מעורב אישי",
+    "category": "גברים 15-99",
+    "pool_length": "25",
+    "time": "01:07.56",
+    "points": 388,
+    "position": "29",
+    "heat": "7",
+    "lane": "2",
+    "competition": "ליגה נוער ובוגרים 1 פ\"ת - 16/10/2026",
+    "competition_date": "2026-10-16",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85400?isModal=True"
   }
 ]
