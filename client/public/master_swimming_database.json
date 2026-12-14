@@ -528058,5 +528058,57 @@
     "competition_date": "2026-10-16",
     "source": "Loglig",
     "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85400?isModal=True"
+  },
+  {
+    "result_id": "59b1688c58af0b78a6baf50bfe033d16c1f2c340",
+    "swimmer_id": "e515759495de40786c6cc834e32f9e3175bc9673",
+    "swimmer": {
+      "first_name": "קירה גרישצ'וק",
+      "last_name": "",
+      "full_name": "קירה גרישצ'וק"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 חופשי",
+    "category": "בנות 8-10",
+    "pool_length": "25",
+    "time": "00:55.66",
+    "points": 69,
+    "position": "16",
+    "heat": "3",
+    "lane": "1",
+    "competition": "תחרות ליגה 1 - ראשון לציון - 16/10/2026",
+    "competition_date": "2026-10-16",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/84558?isModal=True"
+  },
+  {
+    "result_id": "dd172d5b0c6585860d3ddce8b2fb7cef672d05ac",
+    "swimmer_id": "e515759495de40786c6cc834e32f9e3175bc9673",
+    "swimmer": {
+      "first_name": "קירה גרישצ'וק",
+      "last_name": "",
+      "full_name": "קירה גרישצ'וק"
+    },
+    "gender": "בנות",
+    "birth_year": "2017",
+    "club": {
+      "name_he": "בני הרצליה"
+    },
+    "discipline": "50 חזה",
+    "category": "בנות 8-10",
+    "pool_length": "25",
+    "time": "01:09.54",
+    "points": 67,
+    "position": "11",
+    "heat": "2",
+    "lane": "3",
+    "competition": "תחרות ליגה 1 - ראשון לציון - 16/10/2026",
+    "competition_date": "2026-10-16",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/84559?isModal=True"
   }
 ]
