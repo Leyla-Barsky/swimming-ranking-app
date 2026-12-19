@@ -465,21 +465,34 @@ async function scrapeLogligResults() {
                 if (logligUrl) {
                     try {
                         await page.goto(logligUrl, {
-                            waitUntil: 'domcontentloaded',
-                            timeout: 30000
-                        });
+    waitUntil: 'domcontentloaded',
+    timeout: 60000
+});
 
-                        // המתנה לטעינת קישורי המשחים
-                        await page.waitForSelector(
-                            'a.resultsModal',
-                            {
-                                timeout: 10000
-                            }
-                        ).catch(() => {
-                            console.log(
-                                '  המשחים עדיין לא נטענו בעמוד.'
-                            );
-                        });
+// המתנה של עד 30 שניות לקישורי המשחים
+try {
+    await page.waitForSelector('a.resultsModal', {
+        state: 'attached',
+        timeout: 30000
+    });
+
+    const linksCount = await page.locator('a.resultsModal').count();
+
+    console.log(`  נמצאו ${linksCount} קישורי משחים בעמוד.`);
+} catch (error) {
+    const diagnostic = await page.evaluate(() => ({
+        title: document.title,
+        url: location.href,
+        resultsLinks: document.querySelectorAll('a.resultsModal').length,
+        allLinks: document.querySelectorAll('a').length,
+        tables: document.querySelectorAll('table').length,
+        bodyText: document.body?.innerText?.slice(0, 1000) || ''
+    })).catch(() => null);
+
+    console.log('  לא נמצאו קישורי משחים לאחר 30 שניות.');
+    console.log('  אבחון העמוד:', JSON.stringify(diagnostic));
+}
+
 
                         competitionPageText = await page
                             .locator('body')
