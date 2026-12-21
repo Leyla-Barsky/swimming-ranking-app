@@ -239,7 +239,7 @@
     "url": "https://isr.org.il/comp.asp?compID=16902",
     "source": "Loglig_Iframe",
     "associationUrl": "https://isr.org.il/comp.asp?compID=16902",
-    "logligUrl": null,
+    "logligUrl": "https://loglig.com:2053/LeagueTable/AthleticsDisciplines/15970",
     "regulationUrl": "https://loglig.com:2053/LeagueTable/ShowLeagueDoc/3463"
   },
   {
@@ -347,7 +347,7 @@
     "url": "https://isr.org.il/comp.asp?compID=16900",
     "source": "Loglig_Iframe",
     "associationUrl": "https://isr.org.il/comp.asp?compID=16900",
-    "logligUrl": null,
+    "logligUrl": "https://loglig.com:2053/LeagueTable/AthleticsDisciplines/15967",
     "regulationUrl": "https://loglig.com:2053/LeagueTable/ShowLeagueDoc/3461"
   },
   {
@@ -662,7 +662,7 @@
     "url": "https://isr.org.il/comp.asp?compID=16902",
     "source": "Loglig_Iframe",
     "associationUrl": "https://isr.org.il/comp.asp?compID=16902",
-    "logligUrl": null,
+    "logligUrl": "https://loglig.com:2053/LeagueTable/AthleticsDisciplines/15970",
     "regulationUrl": "https://loglig.com:2053/LeagueTable/ShowLeagueDoc/3463"
   },
   {
@@ -806,7 +806,7 @@
     "url": "https://isr.org.il/comp.asp?compID=16900",
     "source": "Loglig_Iframe",
     "associationUrl": "https://isr.org.il/comp.asp?compID=16900",
-    "logligUrl": null,
+    "logligUrl": "https://loglig.com:2053/LeagueTable/AthleticsDisciplines/15967",
     "regulationUrl": "https://loglig.com:2053/LeagueTable/ShowLeagueDoc/3461"
   },
   {
@@ -887,7 +887,7 @@
     "url": "https://isr.org.il/comp.asp?compID=16923",
     "source": "Loglig_Iframe",
     "associationUrl": "https://isr.org.il/comp.asp?compID=16923",
-    "logligUrl": "https://loglig.com:2053/LeagueTable/AthleticsDisciplines/16174",
+    "logligUrl": "https://loglig.com:2053/Swimming/Competition/16174",
     "regulationUrl": null
   },
   {
