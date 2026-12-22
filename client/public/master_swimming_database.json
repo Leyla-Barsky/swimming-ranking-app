@@ -528136,5 +528136,31 @@
     "competition_date": "2026-10-09",
     "source": "Loglig",
     "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/84542?isModal=True"
+  },
+  {
+    "result_id": "dd5fd0f8e141c17b6257c6885b38fee55f026b1d",
+    "swimmer_id": "b712bcbbcbb619a70d15c2eb7192163065f54c7e",
+    "swimmer": {
+      "first_name": "קים גרשקוביץ",
+      "last_name": "",
+      "full_name": "קים גרשקוביץ"
+    },
+    "gender": "בנות",
+    "birth_year": "2006",
+    "club": {
+      "name_he": "מכבי וייסגל רחובות"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "נשים 14-99",
+    "pool_length": "25",
+    "time": "02:37.14",
+    "points": 463,
+    "position": "2",
+    "heat": "2",
+    "lane": "7",
+    "competition": "ליגה אזורית וייסגל",
+    "competition_date": "2026-11-12",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/87296?isModal=True"
   }
 ]

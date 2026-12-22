@@ -326707,7 +326707,7 @@
     "pool_length": "25",
     "time": "02:37.40",
     "points": 461,
-    "position": "2",
+    "position": "3",
     "heat": "2",
     "lane": "6",
     "competition": "ליגה אזורית וייסגל",
@@ -326733,7 +326733,7 @@
     "pool_length": "25",
     "time": "02:38.37",
     "points": 453,
-    "position": "3",
+    "position": "4",
     "heat": "2",
     "lane": "3",
     "competition": "ליגה אזורית וייסגל",
@@ -326759,7 +326759,7 @@
     "pool_length": "25",
     "time": "02:44.27",
     "points": 405,
-    "position": "4",
+    "position": "5",
     "heat": "2",
     "lane": "5",
     "competition": "ליגה אזורית וייסגל",
@@ -326785,7 +326785,7 @@
     "pool_length": "25",
     "time": "02:44.49",
     "points": 404,
-    "position": "5",
+    "position": "6",
     "heat": "1",
     "lane": "4",
     "competition": "ליגה אזורית וייסגל",
@@ -326811,7 +326811,7 @@
     "pool_length": "25",
     "time": "02:46.36",
     "points": 390,
-    "position": "6",
+    "position": "7",
     "heat": "2",
     "lane": "2",
     "competition": "ליגה אזורית וייסגל",
@@ -326837,7 +326837,7 @@
     "pool_length": "25",
     "time": "02:53.33",
     "points": 345,
-    "position": "7",
+    "position": "8",
     "heat": "1",
     "lane": "5",
     "competition": "ליגה אזורית וייסגל",
@@ -326863,7 +326863,7 @@
     "pool_length": "25",
     "time": "03:02.06",
     "points": 298,
-    "position": "8",
+    "position": "9",
     "heat": "1",
     "lane": "3",
     "competition": "ליגה אזורית וייסגל",
@@ -333549,7 +333549,7 @@
     "heat": "2",
     "lane": "3",
     "competition": "ליגה אזורית בני הרצליה - 13/11/2026",
-    "competition_date": "2026-11-13",
+    "competition_date": "2026-11-01",
     "source": "Loglig",
     "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/87321?isModal=True"
   },
@@ -333575,7 +333575,7 @@
     "heat": "2",
     "lane": "5",
     "competition": "ליגה אזורית בני הרצליה - 13/11/2026",
-    "competition_date": "2026-11-13",
+    "competition_date": "2026-11-01",
     "source": "Loglig",
     "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/87321?isModal=True"
   },
@@ -333601,7 +333601,7 @@
     "heat": "2",
     "lane": "2",
     "competition": "ליגה אזורית בני הרצליה - 13/11/2026",
-    "competition_date": "2026-11-13",
+    "competition_date": "2026-11-01",
     "source": "Loglig",
     "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/87321?isModal=True"
   },
@@ -333627,7 +333627,7 @@
     "heat": "2",
     "lane": "6",
     "competition": "ליגה אזורית בני הרצליה - 13/11/2026",
-    "competition_date": "2026-11-13",
+    "competition_date": "2026-11-01",
     "source": "Loglig",
     "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/87321?isModal=True"
   },
@@ -333653,7 +333653,7 @@
     "heat": "2",
     "lane": "4",
     "competition": "ליגה אזורית בני הרצליה - 13/11/2026",
-    "competition_date": "2026-11-13",
+    "competition_date": "2026-11-01",
     "source": "Loglig",
     "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/87321?isModal=True"
   },
@@ -333679,7 +333679,7 @@
     "heat": "2",
     "lane": "1",
     "competition": "ליגה אזורית בני הרצליה - 13/11/2026",
-    "competition_date": "2026-11-13",
+    "competition_date": "2026-11-01",
     "source": "Loglig",
     "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/87321?isModal=True"
   },
@@ -333705,7 +333705,7 @@
     "heat": "1",
     "lane": "4",
     "competition": "ליגה אזורית בני הרצליה - 13/11/2026",
-    "competition_date": "2026-11-13",
+    "competition_date": "2026-11-01",
     "source": "Loglig",
     "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/87321?isModal=True"
   },
@@ -333731,7 +333731,7 @@
     "heat": "1",
     "lane": "5",
     "competition": "ליגה אזורית בני הרצליה - 13/11/2026",
-    "competition_date": "2026-11-13",
+    "competition_date": "2026-11-01",
     "source": "Loglig",
     "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/87321?isModal=True"
   },
@@ -333757,7 +333757,7 @@
     "heat": "2",
     "lane": "8",
     "competition": "ליגה אזורית בני הרצליה - 13/11/2026",
-    "competition_date": "2026-11-13",
+    "competition_date": "2026-11-01",
     "source": "Loglig",
     "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/87321?isModal=True"
   },
@@ -333783,7 +333783,7 @@
     "heat": "2",
     "lane": "7",
     "competition": "ליגה אזורית בני הרצליה - 13/11/2026",
-    "competition_date": "2026-11-13",
+    "competition_date": "2026-11-01",
     "source": "Loglig",
     "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/87321?isModal=True"
   },
@@ -333809,7 +333809,7 @@
     "heat": "1",
     "lane": "3",
     "competition": "ליגה אזורית בני הרצליה - 13/11/2026",
-    "competition_date": "2026-11-13",
+    "competition_date": "2026-11-01",
     "source": "Loglig",
     "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/87321?isModal=True"
   },
@@ -524106,5 +524106,31 @@
     "competition_date": "2026-10-09",
     "source": "Loglig",
     "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/84542?isModal=True"
+  },
+  {
+    "result_id": "dd5fd0f8e141c17b6257c6885b38fee55f026b1d",
+    "swimmer_id": "b712bcbbcbb619a70d15c2eb7192163065f54c7e",
+    "swimmer": {
+      "first_name": "קים גרשקוביץ",
+      "last_name": "",
+      "full_name": "קים גרשקוביץ"
+    },
+    "gender": "בנות",
+    "birth_year": "2006",
+    "club": {
+      "name_he": "מכבי וייסגל רחובות"
+    },
+    "discipline": "200 מעורב אישי",
+    "category": "נשים 14-99",
+    "pool_length": "25",
+    "time": "02:37.14",
+    "points": 463,
+    "position": "2",
+    "heat": "2",
+    "lane": "7",
+    "competition": "ליגה אזורית וייסגל",
+    "competition_date": "2026-11-12",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/87296?isModal=True"
   }
 ]
