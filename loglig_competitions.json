@@ -979,5 +979,59 @@
     "associationUrl": "https://isr.org.il/comp.asp?compID=16936",
     "logligUrl": "https://loglig.com:2053/LeagueTable/AthleticsDisciplines/16349",
     "regulationUrl": null
+  },
+  {
+    "id": 16937,
+    "title": "מוקדמות אליפות ישראל arena לצעירים בבריכות קצרות חורף 2027 - מוקדמות מחוז צפון",
+    "url": "https://isr.org.il/comp.asp?compID=16937",
+    "source": "Loglig_Iframe",
+    "associationUrl": "https://isr.org.il/comp.asp?compID=16937",
+    "logligUrl": "https://loglig.com:2053/Swimming/Competition/16436",
+    "regulationUrl": null
+  },
+  {
+    "id": 16938,
+    "title": "מוקדמות אליפות ישראל arena לצעירים בבריכות קצרות חורף 2027 - מוקדמות מחוז שרון",
+    "url": "https://isr.org.il/comp.asp?compID=16938",
+    "source": "Loglig_Iframe",
+    "associationUrl": "https://isr.org.il/comp.asp?compID=16938",
+    "logligUrl": "https://loglig.com:2053/Swimming/Competition/16437",
+    "regulationUrl": null
+  },
+  {
+    "id": 16940,
+    "title": "מוקדמות אליפות ישראל arena לצעירים בבריכות קצרות חורף 2027 - מוקדמות מחוז שפלה וירושלים",
+    "url": "https://isr.org.il/comp.asp?compID=16940",
+    "source": "Loglig_Iframe",
+    "associationUrl": "https://isr.org.il/comp.asp?compID=16940",
+    "logligUrl": "https://loglig.com:2053/Swimming/Competition/16439",
+    "regulationUrl": null
+  },
+  {
+    "id": 16941,
+    "title": "מוקדמות אליפות ישראל arena לצעירים בבריכות קצרות חורף 2027 - מוקדמות מחוז דרום",
+    "url": "https://isr.org.il/comp.asp?compID=16941",
+    "source": "Loglig_Iframe",
+    "associationUrl": "https://isr.org.il/comp.asp?compID=16941",
+    "logligUrl": "https://loglig.com:2053/Swimming/Competition/16440",
+    "regulationUrl": null
+  },
+  {
+    "id": 16939,
+    "title": "מוקדמות אליפות ישראל arena לצעירים בבריכות קצרות חורף 2027 - מוקדמות מחוז מרכז",
+    "url": "https://isr.org.il/comp.asp?compID=16939",
+    "source": "Loglig_Iframe",
+    "associationUrl": "https://isr.org.il/comp.asp?compID=16939",
+    "logligUrl": "https://loglig.com:2053/Swimming/Competition/16438",
+    "regulationUrl": null
+  },
+  {
+    "id": 16942,
+    "title": "אליפות ישראל arena לצעירים בבריכות קצרות חורף 2027",
+    "url": "https://isr.org.il/comp.asp?compID=16942",
+    "source": "Loglig_Iframe",
+    "associationUrl": "https://isr.org.il/comp.asp?compID=16942",
+    "logligUrl": "https://loglig.com:2053/Swimming/Competition/16441",
+    "regulationUrl": null
   }
 ]
