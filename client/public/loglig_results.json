@@ -524262,5 +524262,135 @@
     "competition_date": "2026-10-23",
     "source": "Loglig",
     "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85283?isModal=True"
+  },
+  {
+    "result_id": "acfd54313aaab31b7f07556ea045d7326f6176d5",
+    "swimmer_id": "67950ff10304fa54091ce288495f3e9bb799433a",
+    "swimmer": {
+      "first_name": "ספיר קאושנסקי",
+      "last_name": "",
+      "full_name": "ספיר קאושנסקי"
+    },
+    "gender": "בנות",
+    "birth_year": "2012",
+    "club": {
+      "name_he": "מכבי וייסגל רחובות"
+    },
+    "discipline": "50 חופשי",
+    "category": "נשים 12-99",
+    "pool_length": "25",
+    "time": "00:28.02",
+    "points": 540,
+    "position": "13",
+    "heat": "18",
+    "lane": "6",
+    "competition": "תחרות ליגה מרחקים ארוכים 25 מ' צד דרומי - 06/11/2026",
+    "competition_date": "2026-11-06",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85723?isModal=True"
+  },
+  {
+    "result_id": "eeded68e396023269adc413f90cda1150b3f6177",
+    "swimmer_id": "67950ff10304fa54091ce288495f3e9bb799433a",
+    "swimmer": {
+      "first_name": "ספיר קאושנסקי",
+      "last_name": "",
+      "full_name": "ספיר קאושנסקי"
+    },
+    "gender": "בנות",
+    "birth_year": "2012",
+    "club": {
+      "name_he": "מכבי וייסגל רחובות"
+    },
+    "discipline": "100 מעורב אישי",
+    "category": "נשים 12-99",
+    "pool_length": "25",
+    "time": "01:09.76",
+    "points": 493,
+    "position": "17",
+    "heat": "15",
+    "lane": "8",
+    "competition": "תחרות ליגה מרחקים ארוכים 25 מ' צד דרומי - 06/11/2026",
+    "competition_date": "2026-11-07",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85726?isModal=True"
+  },
+  {
+    "result_id": "5b68f2644483787fa416feae1ac9bfda5f3d1024",
+    "swimmer_id": "67950ff10304fa54091ce288495f3e9bb799433a",
+    "swimmer": {
+      "first_name": "ספיר קאושנסקי",
+      "last_name": "",
+      "full_name": "ספיר קאושנסקי"
+    },
+    "gender": "בנות",
+    "birth_year": "2012",
+    "club": {
+      "name_he": "מכבי וייסגל רחובות"
+    },
+    "discipline": "400 חופשי",
+    "category": "נשים 12-99",
+    "pool_length": "25",
+    "time": "04:44.18",
+    "points": 531,
+    "position": "26",
+    "heat": "7",
+    "lane": "5",
+    "competition": "תחרות ליגה מרחקים ארוכים 25 מ' צד דרומי - 06/11/2026",
+    "competition_date": "2026-11-07",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85727?isModal=True"
+  },
+  {
+    "result_id": "f0f4eb16db6de7af85424ee8da9f2dd33a877a98",
+    "swimmer_id": "67950ff10304fa54091ce288495f3e9bb799433a",
+    "swimmer": {
+      "first_name": "ספיר קאושנסקי",
+      "last_name": "",
+      "full_name": "ספיר קאושנסקי"
+    },
+    "gender": "בנות",
+    "birth_year": "2012",
+    "club": {
+      "name_he": "מכבי וייסגל רחובות"
+    },
+    "discipline": "50 פרפר",
+    "category": "נשים 12-99",
+    "pool_length": "25",
+    "time": "00:30.72",
+    "points": 473,
+    "position": "19",
+    "heat": "11",
+    "lane": "1",
+    "competition": "תחרות ליגה מרחקים ארוכים 25 מ' צד דרומי - 06/11/2026",
+    "competition_date": "2026-11-07",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/85731?isModal=True"
+  },
+  {
+    "result_id": "00afaeadb0b1dd818050caf67388eea4a5484c03",
+    "swimmer_id": "67950ff10304fa54091ce288495f3e9bb799433a",
+    "swimmer": {
+      "first_name": "ספיר קאושנסקי",
+      "last_name": "",
+      "full_name": "ספיר קאושנסקי"
+    },
+    "gender": "בנות",
+    "birth_year": "2012",
+    "club": {
+      "name_he": "מכבי וייסגל רחובות"
+    },
+    "discipline": "100 חופשי",
+    "category": "נשים 14-99",
+    "pool_length": "25",
+    "time": "01:00.45",
+    "points": 574,
+    "position": "1",
+    "heat": "2",
+    "lane": "5",
+    "competition": "ליגה אזורית וייסגל",
+    "competition_date": "2026-11-12",
+    "source": "Loglig",
+    "event_url": "https://loglig.com:2053/LeagueTable/AthleticsDisciplineResults/87290?isModal=True"
   }
 ]
