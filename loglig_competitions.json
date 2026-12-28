@@ -1033,5 +1033,14 @@
     "associationUrl": "https://isr.org.il/comp.asp?compID=16942",
     "logligUrl": "https://loglig.com:2053/Swimming/Competition/16441",
     "regulationUrl": null
+  },
+  {
+    "id": 16943,
+    "title": "אליפות רעננה",
+    "url": "https://isr.org.il/comp.asp?compID=16943",
+    "source": "Loglig_Iframe",
+    "associationUrl": "https://isr.org.il/comp.asp?compID=16943",
+    "logligUrl": "https://loglig.com:2053/Swimming/Competition/16434",
+    "regulationUrl": null
   }
 ]
